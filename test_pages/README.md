@@ -18,7 +18,7 @@ Private names and the home address are covered with black boxes. These pages are
 3. Company YHM Aeon Tebrau City, date 11/03/2018, total 49.70,
    address S117, Second Floor, Aeon Tebrau City, 1, Jalan Desa Tebrau, Taman Desa Tebrau, 81100 Johor Bahru, Johor.
 
-## Live demo results, 27 Dec 2026 (real model, frozen checker)
+## Live demo results, 27 Dec 2026 (real model, checker before the correction described in the main README)
 
 | Page | Fields | Accepted | Accepted and wrong | Review | Not reported |
 |---|---|---|---|---|---|

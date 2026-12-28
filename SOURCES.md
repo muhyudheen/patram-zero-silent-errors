@@ -4,7 +4,7 @@
 
 | Dataset | What it is | Licence | How we use it |
 |---|---|---|---|
-| [ICDAR 2019 SROIE](https://rrc.cvc.uab.es/?ch=13), from [this copy](https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE) | Real scanned shop receipts, with the company, date, address and total labelled | The copy is published as CC BY 4.0; check the original terms before redistributing images | 30 receipts from the training part to set cutoffs, 100 from the test part to measure. The model is never trained on either |
+| [ICDAR 2019 SROIE](https://rrc.cvc.uab.es/?ch=13), from [this copy](https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE) | Real scanned shop receipts, with the company, date, address and total labelled | The copy is published as CC BY 4.0; check the original terms before redistributing images | 30 receipts from the training part for practice and 60 from the test part in the final test. 100 other test receipts were used in our first round. An earlier version of the checker was wrongly fitted on those too; we removed them on 28 Dec 2026 (see the README). Patram itself is never trained |
 
 We looked at the [Indian Grocery Tax Invoice Image Dataset](https://www.kaggle.com/datasets/surajitsadhukhan/indian-grocery-tax-invoice-image-dataset) and left it out: its photos show real PAN and bank account numbers, which the hackathon rules do not allow.
 

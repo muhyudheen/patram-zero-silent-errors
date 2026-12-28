@@ -1,0 +1,5075 @@
+{
+ "cord_train0_000": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    1346000.0
+   ],
+   "tax_amount": [
+    144695.0
+   ],
+   "service_charge": [
+    100950.0
+   ],
+   "total_amount": [
+    1591600.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_001": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    503000.0
+   ],
+   "tax_amount": [
+    52815.0
+   ],
+   "service_charge": [
+    25150.0
+   ],
+   "total_amount": [
+    580965.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_002": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    334000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    334000.0
+   ],
+   "cash_amount_paid": [
+    350000.0
+   ],
+   "change_amount": [
+    16000.0
+   ]
+  }
+ },
+ "cord_train0_004": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    43636.0
+   ],
+   "tax_amount": [
+    4364.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    48000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    2000.0
+   ]
+  }
+ },
+ "cord_train0_005": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    221000.0
+   ],
+   "tax_amount": [
+    23758.0
+   ],
+   "service_charge": [
+    16575.0
+   ],
+   "total_amount": [
+    261333.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_006": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    56181.0
+   ],
+   "tax_amount": [
+    5618.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    61799.0
+   ],
+   "cash_amount_paid": [
+    62000.0
+   ],
+   "change_amount": [
+    201.0
+   ]
+  }
+ },
+ "cord_train0_008": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    36000.0
+   ],
+   "cash_amount_paid": [
+    51000.0
+   ],
+   "change_amount": [
+    15000.0
+   ]
+  }
+ },
+ "cord_train0_009": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    40000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    40000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    60000.0
+   ]
+  }
+ },
+ "cord_train0_012": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    87275.0
+   ],
+   "tax_amount": [
+    8728.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    96000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_015": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    261000.0
+   ],
+   "tax_amount": [
+    27666.0
+   ],
+   "service_charge": [
+    15660.0
+   ],
+   "total_amount": [
+    304326.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_018": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    25000.0
+   ],
+   "tax_amount": [
+    2500.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    27500.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    72500.0
+   ]
+  }
+ },
+ "cord_train0_019": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    1343000.0
+   ],
+   "tax_amount": [
+    142358.0
+   ],
+   "service_charge": [
+    80580.0
+   ],
+   "total_amount": [
+    1565938.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_020": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    26950.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    26950.0
+   ],
+   "cash_amount_paid": [
+    26950.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_022": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    22000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    78000.0
+   ]
+  }
+ },
+ "cord_train0_023": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    21000.0
+   ],
+   "tax_amount": [
+    0.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    21000.0
+   ],
+   "cash_amount_paid": [
+    21000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_025": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    14000.0
+   ],
+   "cash_amount_paid": [
+    20000.0
+   ],
+   "change_amount": [
+    6000.0
+   ]
+  }
+ },
+ "cord_train0_026": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    15000.0
+   ],
+   "tax_amount": [
+    1500.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    16500.0
+   ],
+   "cash_amount_paid": [
+    50500.0
+   ],
+   "change_amount": [
+    34000.0
+   ]
+  }
+ },
+ "cord_train0_028": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    8000.0
+   ],
+   "tax_amount": [
+    800.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    8800.0
+   ],
+   "cash_amount_paid": [
+    10000.0
+   ],
+   "change_amount": [
+    1200.0
+   ]
+  }
+ },
+ "cord_train0_029": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    226500.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    226500.0
+   ],
+   "cash_amount_paid": [
+    250000.0
+   ],
+   "change_amount": [
+    23500.0
+   ]
+  }
+ },
+ "cord_train0_030": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    8182.0
+   ],
+   "tax_amount": [
+    818.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    9000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    91000.0
+   ]
+  }
+ },
+ "cord_train0_032": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    36000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    36000.0
+   ],
+   "cash_amount_paid": [
+    36000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_033": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    10200.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    10200.0
+   ],
+   "cash_amount_paid": [
+    20000.0
+   ],
+   "change_amount": [
+    9800.0
+   ]
+  }
+ },
+ "cord_train0_034": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    30000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    70000.0
+   ]
+  }
+ },
+ "cord_train0_036": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    510000.0
+   ],
+   "tax_amount": [
+    54255.0
+   ],
+   "service_charge": [
+    35700.0
+   ],
+   "total_amount": [
+    599955.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_037": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    12273.0
+   ],
+   "tax_amount": [
+    1227.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    13500.0
+   ],
+   "cash_amount_paid": [
+    14000.0
+   ],
+   "change_amount": [
+    500.0
+   ]
+  }
+ },
+ "cord_train0_039": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    70000.0
+   ],
+   "cash_amount_paid": [
+    70000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_040": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    108000.0
+   ],
+   "tax_amount": [
+    11394.0
+   ],
+   "service_charge": [
+    5940.0
+   ],
+   "total_amount": [
+    125334.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_046": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    43636.0
+   ],
+   "tax_amount": [
+    4364.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    48000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    52000.0
+   ]
+  }
+ },
+ "cord_train0_047": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    20000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    30000.0
+   ]
+  }
+ },
+ "cord_train0_051": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    30000.0
+   ],
+   "tax_amount": [
+    3000.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    33000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    17000.0
+   ]
+  }
+ },
+ "cord_train0_053": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    36000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    36000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_054": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    26364.0
+   ],
+   "tax_amount": [
+    2636.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    29000.0
+   ],
+   "cash_amount_paid": [
+    30000.0
+   ],
+   "change_amount": [
+    1000.0
+   ]
+  }
+ },
+ "cord_train0_055": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    16363.0
+   ],
+   "tax_amount": [
+    1636.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    17999.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_056": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    49636.0,
+    49636.0
+   ],
+   "tax_amount": [
+    4964.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    54600.0
+   ],
+   "cash_amount_paid": [
+    60100.0
+   ],
+   "change_amount": [
+    5500.0
+   ]
+  }
+ },
+ "cord_train0_057": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    39000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    39000.0
+   ],
+   "cash_amount_paid": [
+    39000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_058": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    35000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    15000.0
+   ]
+  }
+ },
+ "cord_train0_059": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    22727.0
+   ],
+   "tax_amount": [
+    2273.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    25000.0
+   ],
+   "cash_amount_paid": [
+    25000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_060": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    161000.0
+   ],
+   "cash_amount_paid": [
+    161000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_061": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    17000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    17000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    33000.0
+   ]
+  }
+ },
+ "cord_train0_062": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    3600000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_063": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    23600.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    23600.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    26400.0
+   ]
+  }
+ },
+ "cord_train0_064": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    262000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_065": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    591000.0
+   ],
+   "tax_amount": [
+    59100.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    650100.0
+   ],
+   "cash_amount_paid": [
+    650100.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_066": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    52636.0
+   ],
+   "tax_amount": [
+    5264.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    57900.0
+   ],
+   "cash_amount_paid": [
+    60000.0
+   ],
+   "change_amount": [
+    2100.0
+   ]
+  }
+ },
+ "cord_train0_068": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    113000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    113000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_069": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    23000.0
+   ],
+   "cash_amount_paid": [
+    23000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_070": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    150000.0
+   ],
+   "tax_amount": [
+    16200.0
+   ],
+   "service_charge": [
+    12000.0
+   ],
+   "total_amount": [
+    178200.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_071": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    16363.0
+   ],
+   "tax_amount": [
+    1636.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    17999.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_072": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    28000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    22000.0
+   ]
+  }
+ },
+ "cord_train0_073": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    9500.0
+   ],
+   "cash_amount_paid": [
+    10000.0
+   ],
+   "change_amount": [
+    500.0
+   ]
+  }
+ },
+ "cord_train0_074": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    26000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    74000.0
+   ]
+  }
+ },
+ "cord_train0_076": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    30000.0
+   ],
+   "tax_amount": [
+    3000.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    33000.0
+   ],
+   "cash_amount_paid": [
+    40000.0
+   ],
+   "change_amount": [
+    7000.0
+   ]
+  }
+ },
+ "cord_train0_077": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    118101.0
+   ],
+   "tax_amount": [
+    10736.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    118100.0
+   ],
+   "cash_amount_paid": [
+    120000.0
+   ],
+   "change_amount": [
+    1900.0
+   ]
+  }
+ },
+ "cord_train0_079": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    25000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    25000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_080": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    16363.0
+   ],
+   "tax_amount": [
+    1636.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    17999.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_081": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    36000.0
+   ],
+   "cash_amount_paid": [
+    35000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_082": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    20909.0
+   ],
+   "tax_amount": [
+    2091.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    23000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_083": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    101000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    101000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_085": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    57200.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    57200.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_086": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    20000.0
+   ],
+   "tax_amount": [
+    2060.0
+   ],
+   "service_charge": [
+    600.0
+   ],
+   "total_amount": [
+    22660.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_087": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    24000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    26000.0
+   ]
+  }
+ },
+ "cord_train0_088": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    45490.0
+   ],
+   "tax_amount": [
+    4549.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    50039.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_089": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    5000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    5000.0
+   ],
+   "cash_amount_paid": [
+    5000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_090": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    28000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    28000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    22000.0
+   ]
+  }
+ },
+ "cord_train0_091": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    24000.0
+   ],
+   "cash_amount_paid": [
+    30000.0
+   ],
+   "change_amount": [
+    6000.0
+   ]
+  }
+ },
+ "cord_train0_093": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    85000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    15000.0
+   ]
+  }
+ },
+ "cord_train0_094": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    38000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    12000.0
+   ]
+  }
+ },
+ "cord_train0_096": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    22000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    22000.0
+   ],
+   "cash_amount_paid": [
+    52000.0
+   ],
+   "change_amount": [
+    30000.0
+   ]
+  }
+ },
+ "cord_train0_097": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    12000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    12000.0
+   ],
+   "cash_amount_paid": [
+    52000.0
+   ],
+   "change_amount": [
+    40000.0
+   ]
+  }
+ },
+ "cord_train0_098": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    25900.0
+   ],
+   "tax_amount": [
+    2355.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    25900.0
+   ],
+   "cash_amount_paid": [
+    25900.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_099": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    40910.0
+   ],
+   "tax_amount": [
+    4090.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    45000.0
+   ],
+   "cash_amount_paid": [
+    105000.0
+   ],
+   "change_amount": [
+    60000.0
+   ]
+  }
+ },
+ "cord_train0_101": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    13000.0
+   ],
+   "tax_amount": [
+    1300.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    14300.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    85700.0
+   ]
+  }
+ },
+ "cord_train0_102": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    27272.0
+   ],
+   "tax_amount": [
+    2727.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    29999.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    20001.0
+   ]
+  }
+ },
+ "cord_train0_103": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    940000.0
+   ],
+   "tax_amount": [
+    99640.0
+   ],
+   "service_charge": [
+    56400.0
+   ],
+   "total_amount": [
+    1096040.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_104": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    61500.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    61500.0
+   ],
+   "cash_amount_paid": [
+    70000.0
+   ],
+   "change_amount": [
+    8500.0
+   ]
+  }
+ },
+ "cord_train0_107": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    22000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    22000.0
+   ],
+   "cash_amount_paid": [
+    52000.0
+   ],
+   "change_amount": [
+    30000.0
+   ]
+  }
+ },
+ "cord_train0_108": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    30000.0
+   ],
+   "tax_amount": [
+    0.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    30000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_109": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    35000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    15000.0
+   ]
+  }
+ },
+ "cord_train0_110": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    27272.0
+   ],
+   "tax_amount": [
+    2727.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    29999.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    20001.0
+   ]
+  }
+ },
+ "cord_train0_112": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    20000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    20000.0
+   ],
+   "cash_amount_paid": [
+    20000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_113": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [],
+   "cash_amount_paid": [
+    22000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_115": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    40455.0
+   ],
+   "tax_amount": [
+    4046.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    44500.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    5500.0
+   ]
+  }
+ },
+ "cord_train0_116": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    27272.0
+   ],
+   "tax_amount": [
+    2727.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    29999.0
+   ],
+   "cash_amount_paid": [
+    29999.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_117": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    60000.0
+   ],
+   "cash_amount_paid": [
+    60000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_118": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    28000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    28000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    22000.0
+   ]
+  }
+ },
+ "cord_train0_121": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    22000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    78000.0
+   ]
+  }
+ },
+ "cord_train0_122": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    24800.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    75500.0
+   ]
+  }
+ },
+ "cord_train0_123": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    29090.0
+   ],
+   "tax_amount": [
+    2909.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    32000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    18000.0
+   ]
+  }
+ },
+ "cord_train0_124": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    937000.0
+   ],
+   "tax_amount": [
+    99322.0
+   ],
+   "service_charge": [
+    56220.0
+   ],
+   "total_amount": [
+    1092542.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_125": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    17000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    17000.0
+   ],
+   "cash_amount_paid": [
+    18000.0
+   ],
+   "change_amount": [
+    1000.0
+   ]
+  }
+ },
+ "cord_train0_126": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    53200.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    53200.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_127": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    20000.0
+   ],
+   "cash_amount_paid": [
+    20000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_128": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    33000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    33000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    67000.0
+   ]
+  }
+ },
+ "cord_train0_129": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    116000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    116000.0
+   ],
+   "cash_amount_paid": [
+    116000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_130": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    13000.0
+   ],
+   "cash_amount_paid": [
+    13000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_131": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    22000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    28000.0
+   ]
+  }
+ },
+ "cord_train0_132": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    107272.0
+   ],
+   "tax_amount": [
+    10727.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    117999.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_133": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    43000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    7000.0
+   ]
+  }
+ },
+ "cord_train0_134": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    54000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    54000.0
+   ],
+   "cash_amount_paid": [
+    56000.0
+   ],
+   "change_amount": [
+    2000.0
+   ]
+  }
+ },
+ "cord_train0_137": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    80000.0
+   ],
+   "tax_amount": [
+    8000.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    88000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_138": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    366000.0
+   ],
+   "tax_amount": [
+    38430.0
+   ],
+   "service_charge": [
+    18300.0
+   ],
+   "total_amount": [
+    422730.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_139": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    22500.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    22500.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    27500.0
+   ]
+  }
+ },
+ "cord_train0_140": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    69000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    69000.0
+   ],
+   "cash_amount_paid": [
+    80000.0
+   ],
+   "change_amount": [
+    11000.0
+   ]
+  }
+ },
+ "cord_train0_141": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    130000.0
+   ],
+   "cash_amount_paid": [
+    130000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_142": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    55500.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    55500.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_143": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    38000.0
+   ],
+   "tax_amount": [
+    3800.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    41800.0
+   ],
+   "cash_amount_paid": [
+    102000.0
+   ],
+   "change_amount": [
+    60200.0
+   ]
+  }
+ },
+ "cord_train0_144": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    22727.0
+   ],
+   "tax_amount": [
+    2273.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    25000.0
+   ],
+   "cash_amount_paid": [
+    25000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_145": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    28000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    28000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    22000.0
+   ]
+  }
+ },
+ "cord_train0_146": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    482000.0
+   ],
+   "tax_amount": [
+    48685.0
+   ],
+   "service_charge": [
+    33740.0
+   ],
+   "total_amount": [
+    564425.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_147": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    18182.0
+   ],
+   "tax_amount": [
+    1546.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    17001.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_148": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    30000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    70000.0
+   ]
+  }
+ },
+ "cord_train0_149": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    53020.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    53020.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_150": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    20000.0,
+    20000.0
+   ],
+   "tax_amount": [
+    2000.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    22000.0
+   ],
+   "cash_amount_paid": [
+    22000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_151": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    22000.0
+   ],
+   "cash_amount_paid": [
+    52000.0
+   ],
+   "change_amount": [
+    30000.0
+   ]
+  }
+ },
+ "cord_train0_152": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    975000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_153": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    570000.0
+   ],
+   "cash_amount_paid": [
+    57000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_154": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    20000.0
+   ],
+   "cash_amount_paid": [
+    20000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_156": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    27300.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    27300.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    22700.0
+   ]
+  }
+ },
+ "cord_train0_157": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    94000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    6000.0
+   ]
+  }
+ },
+ "cord_train0_158": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    35454.0
+   ],
+   "tax_amount": [
+    3546.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    39000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    61000.0
+   ]
+  }
+ },
+ "cord_train0_159": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    46000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    4000.0
+   ]
+  }
+ },
+ "cord_train0_160": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    38000.0
+   ],
+   "tax_amount": [
+    3990.0
+   ],
+   "service_charge": [
+    1900.0
+   ],
+   "total_amount": [
+    43890.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    6110.0
+   ]
+  }
+ },
+ "cord_train0_163": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    12000.0
+   ],
+   "tax_amount": [
+    1200.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    13200.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_164": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    16363.0
+   ],
+   "tax_amount": [
+    1636.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    17999.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_165": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    21000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    21000.0
+   ],
+   "cash_amount_paid": [
+    21000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_166": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    20000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    30000.0
+   ]
+  }
+ },
+ "cord_train0_167": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    12600.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    12600.0
+   ],
+   "cash_amount_paid": [
+    100700.0
+   ],
+   "change_amount": [
+    88100.0
+   ]
+  }
+ },
+ "cord_train0_168": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    13636.0
+   ],
+   "tax_amount": [
+    1159.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    12750.0
+   ],
+   "cash_amount_paid": [
+    12750.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_169": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    23000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    23000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    27000.0
+   ]
+  }
+ },
+ "cord_train0_170": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    34000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    34000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    16000.0
+   ]
+  }
+ },
+ "cord_train0_172": {
+  "split": "practice",
+  "damage": "shadow",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    40000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    40000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    10000.0
+   ]
+  }
+ },
+ "cord_train0_173": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    346500.0
+   ],
+   "cash_amount_paid": [
+    346500.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train0_174": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    20000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    20000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    80000.0
+   ]
+  }
+ },
+ "cord_train0_177": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    125000.0
+   ],
+   "tax_amount": [
+    12500.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    137500.0
+   ],
+   "cash_amount_paid": [
+    150000.0
+   ],
+   "change_amount": [
+    12500.0
+   ]
+  }
+ },
+ "cord_train0_178": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    259000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_179": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    109400.0
+   ],
+   "tax_amount": [
+    11706.0
+   ],
+   "service_charge": [
+    7658.0
+   ],
+   "total_amount": [
+    128764.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_181": {
+  "split": "practice",
+  "damage": "blur",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    131000.0
+   ],
+   "tax_amount": [
+    13886.0
+   ],
+   "service_charge": [
+    7860.0
+   ],
+   "total_amount": [
+    152746.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_182": {
+  "split": "practice",
+  "damage": "low_res",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    25000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    22500.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_183": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    13636.0
+   ],
+   "tax_amount": [
+    1364.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    15000.0
+   ],
+   "cash_amount_paid": [
+    20000.0
+   ],
+   "change_amount": [
+    5000.0
+   ]
+  }
+ },
+ "cord_train0_186": {
+  "split": "practice",
+  "damage": "photocopy",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    13500.0
+   ],
+   "cash_amount_paid": [
+    13500.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_188": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    21818.0
+   ],
+   "tax_amount": [
+    2182.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    24000.0
+   ],
+   "cash_amount_paid": [
+    25000.0
+   ],
+   "change_amount": [
+    1000.0
+   ]
+  }
+ },
+ "cord_train0_189": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    24000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    26000.0
+   ]
+  }
+ },
+ "cord_train0_190": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    300000.0
+   ],
+   "tax_amount": [
+    30000.0
+   ],
+   "service_charge": [
+    21000.0
+   ],
+   "total_amount": [
+    351000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_191": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    33500.0
+   ],
+   "tax_amount": [
+    200.0,
+    3027.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    33500.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    16500.0
+   ]
+  }
+ },
+ "cord_train0_193": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    1376500.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_194": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    705000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train0_195": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    31500.0
+   ],
+   "cash_amount_paid": [
+    52000.0
+   ],
+   "change_amount": [
+    20500.0
+   ]
+  }
+ },
+ "cord_train0_196": {
+  "split": "practice",
+  "damage": "photo",
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    51000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    51000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train0_197": {
+  "split": "practice",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    67273.0
+   ],
+   "tax_amount": [
+    6727.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    74000.0
+   ],
+   "cash_amount_paid": [
+    74000.0,
+    100000.0
+   ],
+   "change_amount": [
+    26000.0
+   ]
+  }
+ },
+ "cord_train0_198": {
+  "split": "practice",
+  "damage": "fold",
+  "severe": true,
+  "truth": {
+   "subtotal_amount": [
+    18182.0
+   ],
+   "tax_amount": [
+    1818.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    20000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    30000.0
+   ]
+  }
+ },
+ "cord_train1_000": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    49636.0
+   ],
+   "tax_amount": [
+    4964.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    54600.0
+   ],
+   "cash_amount_paid": [
+    54600.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_002": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    46364.0
+   ],
+   "tax_amount": [
+    4636.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    51000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_006": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    57636.0
+   ],
+   "tax_amount": [
+    5764.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    63400.0
+   ],
+   "cash_amount_paid": [
+    70000.0
+   ],
+   "change_amount": [
+    6600.0
+   ]
+  }
+ },
+ "cord_train1_012": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    9500.0
+   ],
+   "cash_amount_paid": [
+    20000.0
+   ],
+   "change_amount": [
+    10500.0
+   ]
+  }
+ },
+ "cord_train1_015": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    67273.0
+   ],
+   "tax_amount": [
+    6727.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    74000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    26000.0
+   ]
+  }
+ },
+ "cord_train1_018": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    398000.0
+   ],
+   "tax_amount": [
+    41949.0
+   ],
+   "service_charge": [
+    21492.0
+   ],
+   "total_amount": [
+    421641.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_019": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    83716.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    83716.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_020": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    40909.0
+   ],
+   "tax_amount": [
+    4091.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    45000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    5000.0
+   ]
+  }
+ },
+ "cord_train1_022": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    18182.0
+   ],
+   "tax_amount": [
+    1818.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    20000.0
+   ],
+   "cash_amount_paid": [
+    20000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train1_023": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    26818.0
+   ],
+   "tax_amount": [
+    2681.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    29500.0
+   ],
+   "cash_amount_paid": [
+    29500.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train1_025": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    17000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    17000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_026": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    82000.0
+   ],
+   "tax_amount": [
+    8200.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    90200.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    9800.0
+   ]
+  }
+ },
+ "cord_train1_028": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    17000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    17000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    83000.0
+   ]
+  }
+ },
+ "cord_train1_029": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    30000.0
+   ],
+   "tax_amount": [
+    3000.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    33000.0
+   ],
+   "cash_amount_paid": [
+    33000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train1_030": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    469000.0
+   ],
+   "tax_amount": [
+    49170.0
+   ],
+   "service_charge": [
+    23450.0
+   ],
+   "total_amount": [
+    541620.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_032": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    562000.0
+   ],
+   "tax_amount": [
+    59572.0
+   ],
+   "service_charge": [
+    33720.0
+   ],
+   "total_amount": [
+    655292.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_033": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    27000.0
+   ],
+   "tax_amount": [
+    2700.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    29700.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_036": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    20000.0
+   ],
+   "tax_amount": [
+    2000.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    22000.0
+   ],
+   "cash_amount_paid": [
+    102000.0
+   ],
+   "change_amount": [
+    80000.0
+   ]
+  }
+ },
+ "cord_train1_039": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    177500.0
+   ],
+   "cash_amount_paid": [
+    100000.0,
+    100000.0
+   ],
+   "change_amount": [
+    22500.0
+   ]
+  }
+ },
+ "cord_train1_051": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    17727.0
+   ],
+   "tax_amount": [
+    1773.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    19500.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    80500.0
+   ]
+  }
+ },
+ "cord_train1_053": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    68180.0
+   ],
+   "tax_amount": [
+    6818.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    75000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    25000.0
+   ]
+  }
+ },
+ "cord_train1_057": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    165000.0
+   ],
+   "tax_amount": [
+    15000.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    165000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_058": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    41000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    41000.0
+   ],
+   "cash_amount_paid": [
+    41000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_060": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    235000.0
+   ],
+   "tax_amount": [
+    23500.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    258500.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_061": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    134000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    134000.0
+   ],
+   "cash_amount_paid": [
+    150000.0
+   ],
+   "change_amount": [
+    16000.0
+   ]
+  }
+ },
+ "cord_train1_064": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    332000.0
+   ],
+   "tax_amount": [
+    35690.0
+   ],
+   "service_charge": [
+    24900.0
+   ],
+   "total_amount": [
+    392590.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_066": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    1065000.0
+   ],
+   "tax_amount": [
+    112890.0
+   ],
+   "service_charge": [
+    63900.0
+   ],
+   "total_amount": [
+    1241790.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_069": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    81400.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    18600.0
+   ]
+  }
+ },
+ "cord_train1_070": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    22000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    78000.0
+   ]
+  }
+ },
+ "cord_train1_071": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    36000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    36000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    14000.0
+   ]
+  }
+ },
+ "cord_train1_073": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    41000.0
+   ],
+   "cash_amount_paid": [
+    51000.0
+   ],
+   "change_amount": [
+    10000.0
+   ]
+  }
+ },
+ "cord_train1_074": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    117000.0
+   ],
+   "tax_amount": [
+    11700.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    128700.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_079": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    15000.0
+   ],
+   "cash_amount_paid": [
+    55000.0
+   ],
+   "change_amount": [
+    40000.0
+   ]
+  }
+ },
+ "cord_train1_080": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    25000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    25000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    25000.0
+   ]
+  }
+ },
+ "cord_train1_081": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    9500.0
+   ],
+   "tax_amount": [
+    950.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    10450.0
+   ],
+   "cash_amount_paid": [
+    10450.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train1_082": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    76364.0
+   ],
+   "tax_amount": [
+    8056.0
+   ],
+   "service_charge": [
+    4200.0
+   ],
+   "total_amount": [
+    88620.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_085": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    75000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    25000.0
+   ]
+  }
+ },
+ "cord_train1_086": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    14000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    14000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_087": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    28000.0
+   ],
+   "cash_amount_paid": [
+    28000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_089": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    169000.0
+   ],
+   "tax_amount": [
+    16900.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    185900.0
+   ],
+   "cash_amount_paid": [
+    200000.0
+   ],
+   "change_amount": [
+    14100.0
+   ]
+  }
+ },
+ "cord_train1_091": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    17000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    17000.0
+   ],
+   "cash_amount_paid": [
+    20000.0
+   ],
+   "change_amount": [
+    3000.0
+   ]
+  }
+ },
+ "cord_train1_093": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    404000.0
+   ],
+   "tax_amount": [
+    42420.0
+   ],
+   "service_charge": [
+    20200.0
+   ],
+   "total_amount": [
+    466620.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_094": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    78000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    78000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_096": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    56000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    56000.0
+   ],
+   "cash_amount_paid": [
+    56000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_101": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    16000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    34000.0
+   ]
+  }
+ },
+ "cord_train1_102": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    365000.0
+   ],
+   "tax_amount": [
+    32120.0
+   ],
+   "service_charge": [
+    28200.0
+   ],
+   "total_amount": [
+    353320.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_107": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    10455.0
+   ],
+   "tax_amount": [
+    1046.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    11500.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    38500.0
+   ]
+  }
+ },
+ "cord_train1_108": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    140000.0
+   ],
+   "cash_amount_paid": [
+    150000.0
+   ],
+   "change_amount": [
+    10000.0
+   ]
+  }
+ },
+ "cord_train1_109": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    9500.0
+   ],
+   "cash_amount_paid": [
+    10000.0
+   ],
+   "change_amount": [
+    500.0
+   ]
+  }
+ },
+ "cord_train1_112": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    10000.0
+   ],
+   "cash_amount_paid": [
+    10000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_113": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    70000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_115": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    12000.0
+   ],
+   "cash_amount_paid": [
+    12000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_117": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    34000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    34000.0
+   ],
+   "cash_amount_paid": [
+    40000.0
+   ],
+   "change_amount": [
+    6000.0
+   ]
+  }
+ },
+ "cord_train1_118": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    50000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_122": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    38500.0
+   ],
+   "cash_amount_paid": [
+    40500.0
+   ],
+   "change_amount": [
+    2000.0
+   ]
+  }
+ },
+ "cord_train1_123": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [
+    3909.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    43000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    7000.0
+   ]
+  }
+ },
+ "cord_train1_124": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    35636.36
+   ],
+   "tax_amount": [
+    3563.64
+   ],
+   "service_charge": [],
+   "total_amount": [
+    39200.0
+   ],
+   "cash_amount_paid": [
+    39200.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train1_125": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    240000.0
+   ],
+   "tax_amount": [
+    26160.0
+   ],
+   "service_charge": [
+    21600.0
+   ],
+   "total_amount": [
+    287760.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_126": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    33636.0
+   ],
+   "tax_amount": [
+    3364.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    37000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_127": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [
+    3600.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    39600.0
+   ],
+   "cash_amount_paid": [
+    0.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train1_128": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    228000.0
+   ],
+   "cash_amount_paid": [
+    228000.0
+   ],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_129": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    30000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    20000.0
+   ]
+  }
+ },
+ "cord_train1_131": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    49091.0
+   ],
+   "tax_amount": [
+    4909.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    54000.0
+   ],
+   "cash_amount_paid": [
+    54000.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train1_132": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    60523.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    60523.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_134": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    80909.0
+   ],
+   "tax_amount": [
+    8091.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    89000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_137": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    66000.0
+   ],
+   "tax_amount": [
+    6600.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    72600.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_140": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    52272.0
+   ],
+   "tax_amount": [
+    5227.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    57500.0
+   ],
+   "cash_amount_paid": [
+    110000.0
+   ],
+   "change_amount": [
+    52500.0
+   ]
+  }
+ },
+ "cord_train1_141": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    138185.0
+   ],
+   "tax_amount": [
+    13819.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    152000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_142": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    47000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    3000.0
+   ]
+  }
+ },
+ "cord_train1_143": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    159000.0
+   ],
+   "tax_amount": [
+    16854.0
+   ],
+   "service_charge": [
+    9540.0
+   ],
+   "total_amount": [
+    185394.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_144": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    121000.0
+   ],
+   "tax_amount": [
+    11000.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    121000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_146": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    45000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    5000.0
+   ]
+  }
+ },
+ "cord_train1_147": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    294000.0
+   ],
+   "tax_amount": [
+    31605.0
+   ],
+   "service_charge": [
+    22050.0
+   ],
+   "total_amount": [
+    347655.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_148": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    45000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    45000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_150": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    29090.0
+   ],
+   "tax_amount": [
+    2909.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    32000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_152": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    50000.0
+   ],
+   "tax_amount": [
+    5150.0
+   ],
+   "service_charge": [
+    1500.0
+   ],
+   "total_amount": [
+    56650.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_153": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    17272.0
+   ],
+   "tax_amount": [
+    1727.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    18999.0
+   ],
+   "cash_amount_paid": [
+    18999.0
+   ],
+   "change_amount": []
+  }
+ },
+ "cord_train1_156": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    33636.0
+   ],
+   "tax_amount": [
+    3364.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    37000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_157": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    246000.0
+   ],
+   "tax_amount": [
+    25646.0
+   ],
+   "service_charge": [
+    10455.0
+   ],
+   "total_amount": [
+    245201.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_159": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    204000.0
+   ],
+   "tax_amount": [
+    20885.0
+   ],
+   "service_charge": [
+    14280.0
+   ],
+   "total_amount": [
+    239165.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ },
+ "cord_train1_160": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    96000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    4000.0
+   ]
+  }
+ },
+ "cord_train1_163": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    52727.0
+   ],
+   "tax_amount": [
+    5273.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    58000.0
+   ],
+   "cash_amount_paid": [
+    58000.0
+   ],
+   "change_amount": [
+    42000.0
+   ]
+  }
+ },
+ "cord_train1_165": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    373600.0
+   ],
+   "tax_amount": [
+    40162.0
+   ],
+   "service_charge": [
+    28020.0
+   ],
+   "total_amount": [
+    441782.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_167": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    80500.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_168": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    13000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    87000.0
+   ]
+  }
+ },
+ "cord_train1_169": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    60000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    60000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    40000.0
+   ]
+  }
+ },
+ "cord_train1_170": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    37727.0
+   ],
+   "tax_amount": [
+    3773.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    41500.0
+   ],
+   "cash_amount_paid": [
+    51500.0
+   ],
+   "change_amount": [
+    10000.0
+   ]
+  }
+ },
+ "cord_train1_172": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    18000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    18000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    82000.0
+   ]
+  }
+ },
+ "cord_train1_173": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    39545.0
+   ],
+   "tax_amount": [
+    3955.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    43500.0
+   ],
+   "cash_amount_paid": [
+    50500.0
+   ],
+   "change_amount": [
+    7000.0
+   ]
+  }
+ },
+ "cord_train1_174": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    70000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    30000.0
+   ]
+  }
+ },
+ "cord_train1_178": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    18000.0
+   ],
+   "tax_amount": [
+    1800.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    19800.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    30200.0
+   ]
+  }
+ },
+ "cord_train1_183": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    18000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    18000.0
+   ],
+   "cash_amount_paid": [
+    19000.0
+   ],
+   "change_amount": [
+    1000.0
+   ]
+  }
+ },
+ "cord_train1_186": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    1028000.0
+   ],
+   "tax_amount": [
+    108968.0
+   ],
+   "service_charge": [
+    61680.0
+   ],
+   "total_amount": [
+    1198648.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_188": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    481000.0
+   ],
+   "tax_amount": [
+    48100.0
+   ],
+   "service_charge": [
+    24050.0
+   ],
+   "total_amount": [
+    553200.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": []
+  }
+ },
+ "cord_train1_189": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    19500.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    19500.0
+   ],
+   "cash_amount_paid": [
+    20000.0
+   ],
+   "change_amount": [
+    500.0
+   ]
+  }
+ },
+ "cord_train1_190": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    42000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    42000.0
+   ],
+   "cash_amount_paid": [
+    50000.0
+   ],
+   "change_amount": [
+    8000.0
+   ]
+  }
+ },
+ "cord_train1_193": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    25000.0
+   ],
+   "cash_amount_paid": [
+    100000.0
+   ],
+   "change_amount": [
+    75000.0
+   ]
+  }
+ },
+ "cord_train1_194": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    22000.0
+   ],
+   "cash_amount_paid": [
+    52000.0
+   ],
+   "change_amount": [
+    30000.0
+   ]
+  }
+ },
+ "cord_train1_195": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    141817.0
+   ],
+   "tax_amount": [
+    14182.0
+   ],
+   "service_charge": [],
+   "total_amount": [
+    155999.0
+   ],
+   "cash_amount_paid": [
+    160000.0
+   ],
+   "change_amount": [
+    4001.0
+   ]
+  }
+ },
+ "cord_train1_196": {
+  "split": "new_test",
+  "damage": null,
+  "severe": false,
+  "truth": {
+   "subtotal_amount": [
+    58000.0
+   ],
+   "tax_amount": [],
+   "service_charge": [],
+   "total_amount": [
+    58000.0
+   ],
+   "cash_amount_paid": [],
+   "change_amount": [
+    0.0
+   ]
+  }
+ }
+}

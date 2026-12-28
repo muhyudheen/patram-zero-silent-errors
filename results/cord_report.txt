@@ -4,30 +4,31 @@ All fields (main result)
                                   accuracy of accepted  silent errors  accepted  to a person  abstained  fields
 Accept everything                 82.2% (77.9%-86.5%)           71     66.7%         0.0%      33.3%     600
 Both answers agree                91.9% (88.3%-95.2%)           27     55.5%        11.2%      33.3%     600
-Confidence cutoff                 90.7% (86.7%-94.2%)           20     36.0%        30.7%      33.3%     600
-Agree + confidence cutoff         96.8% (94.5%-98.9%)            9     47.3%        19.3%      33.3%     600
-Our checker, first look only      92.8% (89.1%-96.2%)           23     53.5%         6.0%      40.5%     600
-Our checker with second look      95.1% (92.1%-97.8%)           15     50.8%         5.8%      43.3%     600
+Confidence cutoff                 91.1% (87.4%-94.4%)           19     35.5%        31.2%      33.3%     600
+Agree + confidence cutoff         96.8% (94.6%-98.9%)            9     47.5%        19.2%      33.3%     600
+Our checker, first look only      92.9% (89.1%-96.2%)           23     53.7%         5.7%      40.7%     600
+Our checker with second look      94.3% (91.3%-97.1%)           18     52.3%         4.3%      43.3%     600
 
 Labelled fields only
                                   accuracy of accepted  silent errors  accepted  to a person  abstained  fields
 Accept everything                 98.8% (97.6%-99.7%)            4     99.1%         0.0%       0.9%     336
 Both answers agree                98.7% (97.4%-99.7%)            4     92.3%         6.8%       0.9%     336
-Confidence cutoff                 99.0% (97.4%-100.0%)            2     58.9%        40.2%       0.9%     336
-Agree + confidence cutoff         99.3% (98.2%-100.0%)            2     82.4%        16.7%       0.9%     336
-Our checker, first look only      99.0% (97.7%-100.0%)            3     89.6%         5.7%       4.8%     336
-Our checker with second look      99.0% (97.7%-100.0%)            3     87.2%         7.1%       5.7%     336
+Confidence cutoff                 99.0% (97.4%-100.0%)            2     58.3%        40.8%       0.9%     336
+Agree + confidence cutoff         99.3% (98.2%-100.0%)            2     82.7%        16.4%       0.9%     336
+Our checker, first look only      99.0% (97.8%-100.0%)            3     89.9%         5.1%       5.1%     336
+Our checker with second look      99.0% (97.7%-100.0%)            3     89.0%         5.4%       5.7%     336
 
 Our checker with second look, by field
                                   accuracy of accepted  silent errors  accepted  to a person  abstained  fields
-subtotal_amount                   89.4% (81.2%-96.6%)            7     66.0%         8.0%      26.0%     100
-tax_amount                        97.0% (90.3%-100.0%)            1     33.0%         6.0%      61.0%     100
+subtotal_amount                   87.0% (78.8%-94.4%)            9     69.0%         5.0%      26.0%     100
+tax_amount                        97.1% (90.3%-100.0%)            1     34.0%         5.0%      61.0%     100
 service_charge                    91.7% (73.3%-100.0%)            1     12.0%         5.0%      83.0%     100
-total_amount                      97.7% (94.1%-100.0%)            2     87.0%         8.0%       5.0%     100
-cash_amount_paid                  93.4% (86.8%-98.5%)            4     61.0%         4.0%      35.0%     100
+total_amount                      97.8% (94.3%-100.0%)            2     90.0%         5.0%       5.0%     100
+cash_amount_paid                  92.1% (85.2%-98.4%)            5     63.0%         2.0%      35.0%     100
 change_amount                    100.0% (100.0%-100.0%)            0     46.0%         4.0%      50.0%     100
 
 Silent errors:
+  cord_test_008  cash_amount_paid  accepted 50,000, CORD says nothing
   cord_test_011  subtotal_amount   accepted 230,000, CORD says nothing
   cord_test_012  subtotal_amount   accepted 120,000, CORD says nothing
   cord_test_012  cash_amount_paid  accepted 120,000, CORD says nothing
@@ -38,7 +39,9 @@ Silent errors:
   cord_test_037  total_amount      accepted 20.000, CORD says nothing
   cord_test_044  subtotal_amount   accepted 30.000, CORD says nothing
   cord_test_049  cash_amount_paid  accepted 30,000, CORD says [50000.0]
+  cord_test_067  subtotal_amount   accepted 9.500,00, CORD says nothing
   cord_test_071  subtotal_amount   accepted 198000, CORD says nothing
+  cord_test_073  subtotal_amount   accepted 22.000, CORD says nothing
   cord_test_079  subtotal_amount   accepted 22.000, CORD says nothing
   cord_test_088  cash_amount_paid  accepted 47,000, CORD says nothing
   cord_test_095  total_amount      accepted 62,000, CORD says [61799.0]

@@ -37,8 +37,8 @@ def load():
     for label in labels:
         name, kind = label["image"], label["type"]
         part = "final" if label["split"] == "fresh" else "practice"
-        if part == "practice" and kind in UNSEEN:
-            continue
+        if part == "practice" and (kind in UNSEEN or name.startswith("sroie_test")):
+            continue  # nothing is fitted on a benchmark's test part (corrected on 28 Dec 2026, see results/before_fix)
         answers = second[name] if part == "final" else first[name]
         one, two = candidates(kind, answers), candidates(kind, answers, second[name])
         for key in one:

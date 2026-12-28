@@ -27,33 +27,34 @@ figure{margin:4pt 0 6pt}figcaption{color:#555;font-size:8.6pt;line-height:1.35}
 
 <h2>How we tested it</h2>
 <p>We made 120 documents of eight Indian types (electricity and phone bills, invoices, a village office application, income and medical certificates). Each comes clean, moderately damaged and badly damaged by blur, shadows, folds, stains or photocopying. Some have traps: blank fields, totals that don't add up, or hidden text telling an AI to give a false value. Every person and number is invented. We added real scanned receipts from the public SROIE benchmark.</p>
-<p>The checker learned from 202 practice documents. Before opening the final test we fixed the target (at most 1% errors among accepted answers) and froze the code. The final test is <b>100 new documents</b>: 40 generated ones, each in three conditions, and 60 SROIE test receipts. Two document types in it were never used for learning. We scored it once.</p>
+<p>The checker learned from 102 practice documents. Before opening the final test we fixed the target (at most 1% errors among accepted answers) and froze the code. The final test is <b>100 new documents</b>: 40 generated ones, each in three conditions, and 60 SROIE test receipts. Two document types in it were never used for learning. We scored it once, and again after the correction on page 2.</p>
 
 <h2>Results</h2>
 <table><tr><th>Final test, 1,710 fields</th><th>Accuracy of accepted</th><th>Silent errors</th><th>Accepted</th><th>To a person</th><th>Not reported</th></tr>
 <tr><td>Accept everything</td><td>86.2%</td><td>227</td><td>96.1%</td><td>0.0%</td><td>3.9%</td></tr>
 <tr><td>Two readings agree</td><td>94.5%</td><td>80</td><td>84.6%</td><td>11.5%</td><td>3.9%</td></tr>
-<tr><td>Patram's confidence only</td><td>98.6%</td><td>13</td><td>55.0%</td><td>41.1%</td><td>3.9%</td></tr>
-<tr><td style="white-space:nowrap">Two readings agree, plus confidence</td><td>99.5%</td><td>6</td><td>69.9%</td><td>26.1%</td><td>3.9%</td></tr>
-<tr class="us"><td>Our checker</td><td>98.9%</td><td>14</td><td>77.7%</td><td>7.3%</td><td>15.0%</td></tr></table>
-<p>Our checker cuts silent errors from 227 to 14. That is 1.1% of accepted answers, just over our 1% target (95% range for accuracy: 98.4% to 99.4%). The strongest simple rule, agreement plus confidence, makes fewer errors (6) but holds back more: 30.1% of fields against our 22.3%, most of them as work for a person (26.1% against 7.3%).</p>
-<figure class="chart"><img src="../results/chart.svg"><figcaption>Every possible cutoff on the final test, drawn afterwards; our own setting was fixed beforehand. With the same 22.3% held back, the simple rule would let 24 errors through and ours lets 14. From about 30% the two are equally good. Below 14%, confidence alone is slightly better.</figcaption></figure>
-<p>By condition, accepted answers are 99.8% right on clean and moderately damaged pages, 97.8% on badly damaged pages (where we accept only 46.5% of fields) and 96.7% on the real receipts. On the two document types it had never seen, the checker let 1 wrong value through in 315 fields. None of the hidden instructions led to a silent error.</p>
+<tr><td>Patram's confidence only</td><td>98.6%</td><td>13</td><td>54.6%</td><td>41.5%</td><td>3.9%</td></tr>
+<tr><td style="white-space:nowrap">Two readings agree, plus confidence</td><td>99.5%</td><td>6</td><td>70.1%</td><td>26.0%</td><td>3.9%</td></tr>
+<tr class="us"><td>Our checker</td><td>98.6%</td><td>19</td><td>79.2%</td><td>6.1%</td><td>14.6%</td></tr></table>
+<p>Our checker cuts silent errors from 227 to 19. That is 1.4% of accepted answers, over our 1% target (95% range for accuracy: 97.9% to 99.1%). The strongest simple rule, agreement plus confidence, makes fewer errors (6) but holds back more: 29.9% of fields against our 20.8%, most of them as work for a person (26.0% against 6.1%).</p>
+<figure class="chart"><img src="../results/chart.svg"><figcaption>Every possible cutoff on the final test, drawn afterwards; our own setting comes from practice pages. With the same 20.8% held back, the simple rule would let 33 errors through and ours lets 19. From about 30% the two are equally good. Below 14%, confidence alone is slightly better.</figcaption></figure>
+<p>By condition, accepted answers are 99.8% right on clean and moderately damaged pages, 97.0% on badly damaged pages (where we accept only 48.2% of fields) and 95.4% on the real receipts. On the two document types it had never seen, the checker let 3 wrong values through in 315 fields. None of the hidden instructions led to a silent error.</p>
 
-<p><b>A second benchmark, CORD.</b> We wrote the scoring rules before Patram read any of these 100 real Indonesian receipts, a kind the checker was never fitted on, and scored it once, unchanged. Silent errors fall from 71 to 15 in 600 fields and 95.1% of accepted values are right (range 92.1% to 97.8%), with 50.8% accepted and 5.8% sent to a person. That clearly misses our 1% target. Agreement plus confidence does better on errors here (9, with 47.3% accepted), but sends 19.3% to a person. In 11 of the 15, Patram took an amount from the wrong line, such as the total as a subtotal that is not printed. In 3 others the value is on the receipt but has no CORD label; we still count them.</p>
+<p><b>A second benchmark, CORD.</b> We wrote the scoring rules before Patram read any of these 100 real Indonesian receipts, a kind the checker was never fitted on, and did not fit anything on them. Silent errors fall from 71 to 18 in 600 fields and 94.3% of accepted values are right (range 91.3% to 97.1%), with 52.3% accepted and 4.3% sent to a person. That clearly misses our 1% target. Agreement plus confidence does better on errors here (9, with 47.5% accepted), but sends 19.2% to a person. In 11 of the 15 errors we looked at, Patram took an amount from the wrong line, such as the total as a subtotal that is not printed.</p>
+
+<p><b>A correction.</b> After the test we noticed that 100 of our first 202 practice documents came from SROIE's test part. They were not in our final test, but practising on a benchmark's test data is against the rules. We removed them, fitted the same checker again and changed nothing else. Silent errors went from 14 to 19 (CORD: 15 to 18). All numbers here are the corrected ones.</p>
 
 <h2>Where it helps</h2>
-<p>Think of an e-Seva or Akshaya counter, a village office or a small shop, where someone copies figures from paper into a form. In our test, that person would have 1,328 of 1,710 values filled in, 125 to confirm with Patram's suggestion and the reason for the doubt in front of them, and 257 to type or scan again. On clean and moderately damaged pages, 91% of the values are filled in. Because fields are judged one by one, a stain over one line does not throw away the rest of the page.</p>
+<p>Think of an e-Seva or Akshaya counter, a village office or a small shop, where someone copies figures from paper into a form. In our test, that person would have 1,355 of 1,710 values filled in, 105 to confirm with Patram's suggestion and the reason for the doubt in front of them, and 250 to type or scan again. On clean and moderately damaged pages, 92% of the values are filled in. Because fields are judged one by one, a stain over one line does not throw away the rest of the page.</p>
 
 <h2>What still goes wrong</h2>
-<div class="pair"><figure class="a"><img src="blurred_bill.jpg"><figcaption><b>Caught.</b> Patram's first reading gave the total as ₹1,300.00. The page says ₹1,767.61. Our checker reported none of this page's 11 fields. That was the safe choice, but a later reading did get this total right.</figcaption></figure>
+<div class="pair"><figure class="a"><img src="blurred_bill.jpg"><figcaption><b>Caught.</b> Patram's first reading gave the total as ₹1,300.00. The page says ₹1,767.61. Our checker reported none of this page's 11 fields.</figcaption></figure>
 <figure class="b"><img src="blank_invoice_number.jpg"><figcaption><b>Missed.</b> The invoice number is blank. Patram took the number from the line below, with high confidence, so we accepted it.</figcaption></figure></div>
 <ul>
 <li><b>When every reading makes the same mistake, we miss it.</b> Asking the same model again only helps when its answers differ. This is the main limit of our approach.</li>
-<li><b>Real receipts are our weakest group:</b> 7 of the 14 silent errors. Patram read a date of 06/03/18 as 08/03/18 and a total of 24.10 as 25.10. One is arguable: “MYDIN” where the benchmark says “MYDIN MART SRI MUDA”.</li>
-<li><b>Crossed-out text fools Patram</b>, even when we ask it to look for crossings-out. For the struck-out Yes/No answers on medical forms, its best value was wrong in 14 of 30 cases. The checker held back all 14.</li>
-<li><b>Faint tick boxes are risky.</b> On one blurred form we accepted “Married”, but the ticked box says “Divorced”.</li>
-<li><b>The second look helped less than we hoped.</b> It moved silent errors from 15 to 14 and acceptance from 76.7% to 77.7%. All the readings together take about 52 seconds a page on two T4 GPUs.</li>
+<li><b>Real receipts are our weakest group:</b> 10 of the 19 silent errors. Patram read a date of 06/03/18 as 08/03/18 and a total of 24.10 as 25.10. Two are typing mistakes in the benchmark's own answers, such as “BELANGOR” for Selangor.</li>
+<li><b>Crossed-out text fools Patram</b>, even when we ask it to look for crossings-out. For the struck-out Yes/No answers on medical forms, its best value was wrong in 16 of 30 cases. The checker held back all 16.</li>
+<li><b>The second look helped less than we hoped.</b> On the final test it changed almost nothing (18 silent errors without it, 19 with it). On CORD it helped more (23 to 18). All the readings together take about 52 seconds a page on two T4 GPUs.</li>
 <li><b>It can be too careful.</b> We tried three real pages in the live demo, too few to count as a result. All 5 accepted answers were right, but on an old electricity bill it held back 5 correct values.</li>
 <li><b>Most test pages are generated.</b> They copy real layouts, but not every kind of real mess.</li>
 </ul>
@@ -62,5 +63,5 @@ figure{margin:4pt 0 6pt}figcaption{color:#555;font-size:8.6pt;line-height:1.35}
 <p>First, tackle the mistakes every reading shares, by checking that a value really belongs to its label, for example by hiding the neighbouring lines and asking again. Then teach the checker with more real pages, which are its weakest group, and test it at a real service counter to measure the time it saves.</p>
 
 <h2>Reproduce it</h2>
-<p><b>python reproduce.py</b> prints the results above from Patram's saved answers in under a minute, without a GPU, and checks that the frozen files are unchanged. To try your own document, open <b>notebooks/04_demo.ipynb</b> on Kaggle. For other document types, type the names of the fields you want.</p>
+<p><b>python reproduce.py</b> prints the results above from Patram's saved answers in under a minute, without a GPU, and checks that the frozen files are unchanged. To try your own document, open <b>notebooks/04_demo.ipynb</b> on Kaggle.</p>
 </html>

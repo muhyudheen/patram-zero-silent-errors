@@ -2,7 +2,7 @@
 
 Patram 1.5 reads a document. Our checker then decides for every field: **accept** the value, **send it to a person**, or **report that it could not be read**. Built for Track 3 of the Patram Innovision Hackathon by BharatGen.
 
-On 100 documents kept for the final test (1,710 fields), wrong values let through fall from **227 to 14**. Of the values we accept, **98.9% are right**, and 7.3% of fields go to a person. On a [second benchmark](#a-second-benchmark-cord) of a new kind, they fall from 71 to 15, and 95.1% are right.
+On 100 documents kept for the final test (1,710 fields), wrong values let through fall from **227 to 19**. Of the values we accept, **98.6% are right**, and 6.1% of fields go to a person. On a [second benchmark](#a-second-benchmark-cord) of a new kind, they fall from 71 to 18, and 94.3% are right.
 
 ![Accuracy of accepted answers against the share of fields held back](results/chart.png)
 
@@ -24,11 +24,17 @@ It checks that the frozen files are unchanged, fits the checker on the practice 
 |---|---|---|---|---|---|
 | Accept everything | 86.2% | 227 | 96.1% | 0.0% | 3.9% |
 | Two readings agree | 94.5% | 80 | 84.6% | 11.5% | 3.9% |
-| Patram's confidence only | 98.6% | 13 | 55.0% | 41.1% | 3.9% |
-| Two readings agree, plus confidence | 99.5% | 6 | 69.9% | 26.1% | 3.9% |
-| **Our checker** | **98.9%** | **14** | **77.7%** | **7.3%** | **15.0%** |
+| Patram's confidence only | 98.6% | 13 | 54.6% | 41.5% | 3.9% |
+| Two readings agree, plus confidence | 99.5% | 6 | 70.1% | 26.0% | 3.9% |
+| **Our checker** | **98.6%** | **19** | **79.2%** | **6.1%** | **14.6%** |
 
 A **silent error** is a wrong value that was accepted, so nobody would check it.
+
+## A correction we made after the test (28 Dec 2026)
+
+Our first version of the checker practised on 202 documents. While checking our sources we found that 100 of them were receipts from the *test* part of SROIE. They were not in our final test, which uses 60 other receipts, but fitting on a benchmark's test part is against the hackathon rules, and our notes wrongly said they were only used to measure.
+
+We took those 100 out, fitted the same checker again with the same 1% target, and changed nothing else. The final test got slightly worse: 19 silent errors instead of 14 (CORD: 18 instead of 15). All numbers here are the corrected ones. The first ones, with their file hashes, are kept in [results/before_fix](results/before_fix).
 
 ## Try it on your own document
 
@@ -52,21 +58,21 @@ Patram does all the reading. The checker sees only Patram's answers and token pr
 
 ## A second benchmark: CORD
 
-We wrote the rules for scoring 100 [CORD](https://huggingface.co/datasets/naver-clova-ix/cord-v2) receipts from Indonesia before Patram had read any of them. They are at the top of [evaluate_cord.py](evaluate_cord.py), with hashes in `results/frozen_cord.txt`. The checker is used unchanged, on a kind of document it was never fitted on, and we scored it once.
+We wrote the rules for scoring 100 [CORD](https://huggingface.co/datasets/naver-clova-ix/cord-v2) receipts from Indonesia before Patram had read any of them. They are at the top of [evaluate_cord.py](evaluate_cord.py), with hashes in `results/frozen_cord.txt`. The checker is not fitted on CORD in any way. We scored it once, and once more after the correction above.
 
 | CORD, 600 fields | Accuracy of accepted | Silent errors | Accepted | To a person | Not reported |
 |---|---|---|---|---|---|
 | Accept everything | 82.2% | 71 | 66.7% | 0.0% | 33.3% |
 | Two readings agree | 91.9% | 27 | 55.5% | 11.2% | 33.3% |
-| Patram's confidence only | 90.7% | 20 | 36.0% | 30.7% | 33.3% |
-| Two readings agree, plus confidence | 96.8% | 9 | 47.3% | 19.3% | 33.3% |
-| **Our checker** | **95.1%** | **15** | **50.8%** | **5.8%** | **43.3%** |
+| Patram's confidence only | 91.1% | 19 | 35.5% | 31.2% | 33.3% |
+| Two readings agree, plus confidence | 96.8% | 9 | 47.5% | 19.2% | 33.3% |
+| **Our checker** | **94.3%** | **18** | **52.3%** | **4.3%** | **43.3%** |
 
-Silent errors fall from 71 to 15, but this misses our 1% target clearly, and here the strictest simple rule does better on errors: 9, while accepting almost as much. Its price is sending three times as many fields to a person.
+Silent errors fall from 71 to 18, but this misses our 1% target clearly, and here the strictest simple rule does better on errors: 9, while accepting almost as much. Its price is sending more than four times as many fields to a person.
 
-CORD has no label for 264 of the 600 fields, often because the receipt does not print them. Any value accepted there counts as an error, and 12 of our 15 are of this kind. On the 336 labelled fields, 99.0% of accepted values are right (3 errors), but accepting everything is almost as good there (98.8%). So the hard part of CORD is noticing that something is *not* on the page.
+CORD has no label for 264 of the 600 fields, often because the receipt does not print them. Any value accepted there counts as an error, and 15 of our 18 are of this kind. On the 336 labelled fields, 99.0% of accepted values are right (3 errors), but accepting everything is almost as good there (98.8%). So the hard part of CORD is noticing that something is *not* on the page.
 
-We looked at the 15 receipts afterwards. In 11, Patram took a printed amount from the wrong line, for example the total as the subtotal. One is a misread digit. In three, the accepted value is printed on the receipt but not labelled; we still count them as errors, because the rules were fixed. The full printout is in [results/cord_report.txt](results/cord_report.txt).
+We looked at the first 15 of these receipts afterwards. In 11, Patram took a printed amount from the wrong line, for example the total as the subtotal. One is a misread digit. In three, the accepted value is printed on the receipt but not labelled; we still count them as errors, because the rules were fixed. The full printout is in [results/cord_report.txt](results/cord_report.txt).
 
 ## What is in here
 
@@ -75,7 +81,7 @@ We looked at the 15 receipts afterwards. In 11, Patram took a printed amount fro
 | `reproduce.py` | The one command that prints every result |
 | `evaluate.py`, `evaluate_cord.py` | The final test and the CORD test |
 | `src/` | Prompts, scoring, checker, live pipeline, document generator |
-| `notebooks/` | The Kaggle notebooks that ran Patram, 02 to 05. They say "send to Claude" where the next step used the output file |
+| `notebooks/` | The Kaggle notebooks that ran Patram, 02 to 07. They say "send to Claude" where the next step used the output file |
 | `data/docs`, `data/fresh` | Our 120 generated documents, each in three conditions, with correct answers |
 | `data/*.jsonl` | Patram's saved answers with the probability of every token |
 | `results/` | Printout, metrics, every single decision, chart, hashes of the frozen files |

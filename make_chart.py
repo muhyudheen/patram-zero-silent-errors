@@ -53,7 +53,7 @@ def main():
     n = ours >= voter.accept_at
     x, y = 100 * (1 - n.mean()), 100 * ours_right[n].mean()
     ax.plot(x, y, "o", ms=9, color="#257de0", mec="white", mew=2, zorder=5)
-    ax.annotate(f"Our setting, chosen before the test:\n{y:.1f}% right, {x:.1f}% held back", (x, y), (x + 3.5, 96.2), color=INK, fontsize=9.5,
+    ax.annotate(f"Our setting, chosen on practice pages:\n{y:.1f}% right, {x:.1f}% held back", (x, y), (x + 3.5, 96.2), color=INK, fontsize=9.5,
                 va="top", arrowprops={"arrowstyle": "-", "color": SOFT, "lw": .8, "shrinkB": 6})
     has = np.isfinite(sure)
     x0, y0 = 100 * (1 - has.mean()), 100 * first_right[has].mean()
