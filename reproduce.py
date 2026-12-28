@@ -4,7 +4,8 @@ Works from Patram's saved answers, so it needs no GPU and takes under a minute. 
 1. checks that the checker and the scoring rules are still the files we froze before the final test,
 2. runs the evaluation and compares the printout with the one we submitted,
 3. scores the CORD receipts and compares that printout too,
-4. draws the chart in the write-up.
+4. fits version 2 of the checker, scores the new test and our final test with it, and compares that printout as well,
+5. draws the chart in the write-up.
 """
 import hashlib
 import os
@@ -13,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-WRITTEN_BY_US = {"src/voter_settings.json"}  # evaluate.py writes this one again, with the line endings of your system
+WRITTEN_BY_US = {"src/voter_settings.json", "src/voter2_settings.json"}  # written again by evaluate.py and evaluate2.py, with the line endings of your system
 
 
 def frozen(name, want):
@@ -33,21 +34,25 @@ def run(script):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    pairs = [line.split(" *") for f in ("frozen.txt", "frozen_cord.txt") for line in (ROOT / "results" / f).read_text().splitlines()]
+    pairs = [line.split(" *") for f in ("frozen.txt", "frozen_cord.txt", "frozen2.txt") for line in (ROOT / "results" / f).read_text().splitlines()]
     changed = [name for want, name in pairs if name not in WRITTEN_BY_US and not frozen(name, want)]
     print("FROZEN FILES:", f"CHANGED since the freeze: {changed}" if changed else "unchanged since the freeze", "\n")
 
-    print("=== FINAL TEST ===\n")
+    print("=== VERSION 1: FINAL TEST ===\n")
     lines = lambda text: [line.rstrip() for line in text.strip().splitlines()]
     same = lines(run("evaluate.py")) == lines((ROOT / "results/final_report.txt").read_text(encoding="utf-8"))
     print("REPRODUCED: identical to the report we submitted.\n" if same else
           "NOT IDENTICAL to results/final_report.txt. Check that you installed the versions in requirements.txt.\n")
 
     if (ROOT / "data/patram_cord.jsonl").exists():
-        print("=== SECOND BENCHMARK: CORD ===\n")
+        print("=== VERSION 1: CORD ===\n")
         cord_same = lines(run("evaluate_cord.py")) == lines((ROOT / "results/cord_report.txt").read_text(encoding="utf-8"))
         same = same and cord_same
         print("REPRODUCED: identical to our CORD report.\n" if cord_same else "NOT IDENTICAL to results/cord_report.txt.\n")
+    print("=== VERSION 2 ===\n")
+    same2 = lines(run("evaluate2.py")) == lines((ROOT / "results/version2_report.txt").read_text(encoding="utf-8"))
+    same = same and same2
+    print("REPRODUCED: identical to our version 2 report.\n" if same2 else "NOT IDENTICAL to results/version2_report.txt.\n")
     run("make_chart.py")
     sys.exit(1 if changed or not same else 0)
 

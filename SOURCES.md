@@ -4,7 +4,7 @@
 
 | Dataset | What it is | Licence | How we use it |
 |---|---|---|---|
-| [ICDAR 2019 SROIE](https://rrc.cvc.uab.es/?ch=13), from [this copy](https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE) | Real scanned shop receipts, with the company, date, address and total labelled | The copy is published as CC BY 4.0; check the original terms before redistributing images | 30 receipts from the training part for practice and 60 from the test part in the final test. 100 other test receipts were used in our first round. An earlier version of the checker was wrongly fitted on those too; we removed them on 28 Dec 2026 (see the README). Patram itself is never trained |
+| [ICDAR 2019 SROIE](https://rrc.cvc.uab.es/?ch=13), from [this copy](https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE) | Real scanned shop receipts, with the company, date, address and total labelled | The copy is published as CC BY 4.0; check the original terms before redistributing images | 100 receipts from the training part for practice and 60 from the test part in the final test. 100 other test receipts were used in our first round. An earlier version of the checker was wrongly fitted on those too; we removed them on 28 Dec 2026 (see the README). Patram itself is never trained |
 
 We looked at the [Indian Grocery Tax Invoice Image Dataset](https://www.kaggle.com/datasets/surajitsadhukhan/indian-grocery-tax-invoice-image-dataset) and left it out: its photos show real PAN and bank account numbers, which the hackathon rules do not allow.
 
@@ -29,4 +29,4 @@ Some documents are deliberately awkward: blank fields, totals that do not add up
 
 ## Second public benchmark: CORD
 
-[CORD v2](https://huggingface.co/datasets/naver-clova-ix/cord-v2) by NAVER CLOVA (Park et al., 2019), CC BY 4.0. We use the 100 test receipts, photographed in Indonesian shops and restaurants, to measure only. Shop names and private details were already blurred by its authors. We looked at the labels and a few photos from its validation part to decide which fields to ask for; nothing is trained or tuned on CORD.
+[CORD v2](https://huggingface.co/datasets/naver-clova-ix/cord-v2) by NAVER CLOVA (Park et al., 2019), CC BY 4.0. We use the 100 test receipts, photographed in Indonesian shops and restaurants, to measure version 1 only. Shop names and private details were already blurred by its authors. We looked at the labels and a few photos from its validation part to decide which fields to ask for. For version 2 we use 250 receipts from its training part: 150 for practice, 75 of them damaged by us, and 100 for the new test.

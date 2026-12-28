@@ -8,9 +8,9 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from evaluate import load
+from evaluate2 import our_pages
 from checker import contradicted_total
-from pipeline import load_settings
+from pipeline2 import load_settings2
 
 ROOT = Path(__file__).parent
 INK, SOFT, GRID = "#191919", "#666666", "#e6e6e6"
@@ -27,8 +27,7 @@ def curve(strength, right):
 
 
 def main():
-    rows = [r for r in load() if r["part"] == "final"]
-    voter = load_settings()[1]
+    rows, voter = our_pages()[1], load_settings2()[1]
     never = -np.inf
     sure, agree, ours, first_right, ours_right = [], [], [], [], []
     for r in rows:

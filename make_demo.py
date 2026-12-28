@@ -8,7 +8,7 @@ from PIL import Image
 
 ROOT = Path(__file__).parent
 sys.path.insert(0, str(ROOT / "src"))
-from pipeline import load_settings, read_answers
+from pipeline2 import load_settings2, read_answers2
 from report import CSS, render
 from schemas import score
 
@@ -44,7 +44,8 @@ document.querySelectorAll('input').forEach(c=>c.onchange=()=>{document.querySele
 def main():
     labels = {r["image"]: r for r in json.loads((ROOT / "data/fresh/labels.json").read_text(encoding="utf-8"))}
     answers = {r["image"]: r for r in map(json.loads, (ROOT / "data/patram_second_look.jsonl").read_text(encoding="utf-8").splitlines())}
-    voter = load_settings()[1]
+    checks = {r["image"]: r["check"] for r in map(json.loads, (ROOT / "data/patram_label_check.jsonl").read_text(encoding="utf-8").splitlines())}
+    voter = load_settings2()[1]
     out = ROOT / "demo"
     if out.exists():
         shutil.rmtree(out)
@@ -53,7 +54,7 @@ def main():
     tabs, sections = [], []
     for n, (name, title, text) in enumerate(PICKS):
         label = labels[name]
-        rows = read_answers(label["type"], answers[name], answers[name], voter)
+        rows = read_answers2(label["type"], {**answers[name], "check": checks[name]}, voter)
         for r in rows:
             r["truth"] = label["truth"][r["key"]] if r["key"] not in label["unreadable"] else None
             r["correct"] = score(label["type"], r["key"], r["value"], r["truth"], r["truth"] is not None) == "correct"
@@ -62,15 +63,15 @@ def main():
         sections.append(f'<section role="tabpanel"{"" if n == 0 else " hidden"}><div class="about"><p>{text}</p><label><input type="checkbox">Show the correct values</label></div>'
                         + render(rows, f"images/{name}", title, with_css=False) + "</section>")
 
-    m = json.loads((ROOT / "results/metrics.json").read_text())["methods"]
-    everything, ours = m["Accept everything"], m["Our checker with second look"]
+    m = json.loads((ROOT / "results/metrics2.json").read_text())
+    (new_all, new), (old_all, old) = ((m[t]["Accept everything"], m[t]["Version 2"]) for t in ("new test", "final test, seen before"))
     html = f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zero silent errors with Patram 1.5</title><style>{STYLE}{CSS}</style><main>
 <h1>A checker for Patram that says when it isn't sure</h1>
-<p class="lead">Patram 1.5 reads each field up to four times. Our checker then accepts the value, sends it to a person, or reports that it could not be read.</p>
-<div class="score"><div><b>{everything['silent_errors']} → {ours['silent_errors']}</b>wrong values let through on {ours['fields']:,} fields from 100 documents kept for the final test</div>
-<div><b>{everything['accuracy']:.1%} → {ours['accuracy']:.1%}</b>of accepted values are correct</div>
-<div><b>{ours['review']:.1%}</b>of fields go to a person. Another {ours['abstain']:.1%} are reported as unreadable</div></div>
+<p class="lead">Patram 1.5 reads each field up to four times and says which label belongs to each value. Our checker then accepts the value, sends it to a person, or reports that it could not be read.</p>
+<div class="score"><div><b>{new_all['silent_errors']} → {new['silent_errors']}</b>wrong values let through on 100 new real receipts ({new['fields']} fields)</div>
+<div><b>{old_all['silent_errors']} → {old['silent_errors']}</b>on our 100 test documents ({old['fields']:,} fields), where {old['accuracy']:.1%} of accepted values are right</div>
+<div><b>{old['review']:.1%}</b>of those fields go to a person. Another {old['abstain']:.1%} are reported as unreadable</div></div>
 <nav role="tablist" aria-label="Example documents">{''.join(tabs)}</nav>{''.join(sections)}
 <footer>These pages are from our final test set. They are generated documents: every name, number and amount is invented. The answers shown are Patram's real saved answers. Click a page to enlarge it.</footer>
 </main><script>{SCRIPT}</script></html>"""

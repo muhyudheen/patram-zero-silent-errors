@@ -2,7 +2,7 @@
 
 Patram 1.5 reads a document. Our checker then decides for every field: **accept** the value, **send it to a person**, or **report that it could not be read**. Built for Track 3 of the Patram Innovision Hackathon by BharatGen.
 
-On 100 documents kept for the final test (1,710 fields), wrong values let through fall from **227 to 19**. Of the values we accept, **98.6% are right**, and 6.1% of fields go to a person. On a [second benchmark](#a-second-benchmark-cord) of a new kind, they fall from 71 to 18, and 94.3% are right.
+On 100 real receipts that nobody had looked at before, wrong values let through fall from **63 to 10**. On our own 100 test documents they fall from **227 to 6**, and **99.5%** of the values we accept are right.
 
 ![Accuracy of accepted answers against the share of fields held back](results/chart.png)
 
@@ -11,81 +11,91 @@ On 100 documents kept for the final test (1,710 fields), wrong values let throug
 
 ## Reproduce the results
 
-You need Python 3.11 or newer. No GPU and no model download: this works from Patram's saved answers and takes under a minute.
+You need Python 3.11 or newer. No GPU and no model download: this works from Patram's saved answers and takes about a minute.
 
 ```
 pip install -r requirements.txt
 python reproduce.py
 ```
 
-It checks that the frozen files are unchanged, fits the checker on the practice documents, scores the final test, prints every table, and says whether the printout is identical to [the one we submitted](results/final_report.txt).
-
-| Final test, 1,710 fields | Accuracy of accepted | Silent errors | Accepted | To a person | Not reported |
-|---|---|---|---|---|---|
-| Accept everything | 86.2% | 227 | 96.1% | 0.0% | 3.9% |
-| Two readings agree | 94.5% | 80 | 84.6% | 11.5% | 3.9% |
-| Patram's confidence only | 98.6% | 13 | 54.6% | 41.5% | 3.9% |
-| Two readings agree, plus confidence | 99.5% | 6 | 70.1% | 26.0% | 3.9% |
-| **Our checker** | **98.6%** | **19** | **79.2%** | **6.1%** | **14.6%** |
+It checks that the locked files are unchanged, fits the checkers on the practice documents, scores every test, and says whether each printout is identical to the one we submitted ([version 2](results/version2_report.txt), [version 1](results/final_report.txt), [CORD with version 1](results/cord_report.txt)).
 
 A **silent error** is a wrong value that was accepted, so nobody would check it.
 
-## A correction we made after the test (28 Dec 2026)
+### Main result: 100 new receipts
 
-Our first version of the checker practised on 202 documents. While checking our sources we found that 100 of them were receipts from the *test* part of SROIE. They were not in our final test, which uses 60 other receipts, but fitting on a benchmark's test part is against the hackathon rules, and our notes wrongly said they were only used to measure.
+Real receipts from CORD's training part, picked at random. We [published the rules](results/new_test_rules.md) and locked the checker before scoring them, and scored them once.
 
-We took those 100 out, fitted the same checker again with the same 1% target, and changed nothing else. The final test got slightly worse: 19 silent errors instead of 14 (CORD: 18 instead of 15). All numbers here are the corrected ones. The first ones, with their file hashes, are kept in [results/before_fix](results/before_fix).
+| New test, 600 fields | Accuracy of accepted | Silent errors | Accepted | To a person | Not reported |
+|---|---|---|---|---|---|
+| Accept everything | 85.0% | 63 | 70.0% | 0.0% | 30.0% |
+| Two readings agree | 93.1% | 25 | 60.0% | 10.0% | 30.0% |
+| Patram's confidence only | 94.3% | 12 | 35.0% | 35.0% | 30.0% |
+| Two readings agree, plus confidence | 97.0% | 7 | 39.5% | 30.5% | 30.0% |
+| Our checker, version 1 | 94.4% | 19 | 56.7% | 4.8% | 38.5% |
+| Version 1 with more practice pages | 96.3% | 11 | 50.0% | 12.0% | 38.0% |
+| **Our checker, version 2** | **96.8%** | **10** | **52.8%** | **7.3%** | **39.8%** |
 
-## Try it on your own document
+This is still 3.2% errors, so our 1% target is missed on this kind of page. The strictest simple rule makes 7 errors, but accepts far less and sends four times as many fields to a person. If both accept the same share, it makes 11 errors and ours 10, and it still sends more than twice as many to a person. Most of the gain over version 1 comes from practising on more real pages; the new signals add a little on top.
 
-The live demo runs Patram on Kaggle's free GPUs.
+Seven of the 10 errors are values for which CORD has no label. In all seven the field is "cash amount paid", and the label Patram copied for it names a card or e-wallet, such as "CIMB VISA": the amount is right, but it was not cash.
 
-1. On Hugging Face, get access to [Patram1.5-7B](https://huggingface.co/bharatgenai/Patram1.5-7B) and make a read token.
-2. On Kaggle, upload `data/patram_demo_dataset.zip` as a dataset named `patram-demo`.
-3. Import `notebooks/04_demo.ipynb`. Choose **GPU T4 x2**, turn **Internet On**, add the `patram-demo` dataset, and add your token as a secret named `HF_TOKEN`.
-4. Choose **Run All**, wait about 5 minutes for Patram to load, and use the form at the bottom.
+### Our 100 test documents
 
-Pick a document type, or choose "Something else" and type the names of the fields you want. A page takes from half a minute to two minutes. Please use public or invented documents only.
+40 generated documents in three conditions, and 60 real receipts from SROIE's test part. We had already seen the results of version 1 here, so for version 2 this is a check and not fresh evidence.
+
+| 1,710 fields | Accuracy of accepted | Silent errors | Accepted | To a person | Not reported |
+|---|---|---|---|---|---|
+| Accept everything | 86.2% | 227 | 96.1% | 0.0% | 3.9% |
+| Two readings agree | 94.5% | 80 | 84.6% | 11.5% | 3.9% |
+| Patram's confidence only | 98.9% | 9 | 46.1% | 49.9% | 3.9% |
+| Two readings agree, plus confidence | 99.8% | 2 | 59.5% | 36.5% | 3.9% |
+| Our checker, version 1 | 98.6% | 19 | 79.2% | 6.1% | 14.6% |
+| **Our checker, version 2** | **99.5%** | **6** | **72.1%** | **12.2%** | **15.7%** |
+
+If the best simple rule accepts the same share as version 2, it makes 10 errors and ours 6.
 
 ## How it works
 
 1. **Two first readings:** all fields as JSON, then again as a list, in other words and in reverse order.
 2. **Inspection:** for each label, Patram says whether the space is OK, blank, crossed out or unclear, what is written there, and in which part of the page.
 3. **Zoom:** doubtful fields are read again from an enlarged half of the page.
-4. **Decision:** a small logistic regression scores every value Patram offered, using token confidence, agreement, sums, formats and the rest of the page. A total that contradicts its own parts is never accepted without a person.
+4. **Label check (new in version 2):** Patram names the printed label of each field and, separately, the label printed next to each value. If the value belongs to the field, both answers match. This needs no word list, so it works in other languages.
+5. **Decision:** a small logistic regression scores every value Patram offered, using token confidence, agreement, labels, sums, formats and the rest of the page. A total that contradicts its own parts is never accepted without a person.
 
 Patram does all the reading. The checker sees only Patram's answers and token probabilities.
 
-## A second benchmark: CORD
+## Try it on your own document
 
-We wrote the rules for scoring 100 [CORD](https://huggingface.co/datasets/naver-clova-ix/cord-v2) receipts from Indonesia before Patram had read any of them. They are at the top of [evaluate_cord.py](evaluate_cord.py), with hashes in `results/frozen_cord.txt`. The checker is not fitted on CORD in any way. We scored it once, and once more after the correction above.
+The live demo runs Patram on Kaggle's free GPUs.
 
-| CORD, 600 fields | Accuracy of accepted | Silent errors | Accepted | To a person | Not reported |
-|---|---|---|---|---|---|
-| Accept everything | 82.2% | 71 | 66.7% | 0.0% | 33.3% |
-| Two readings agree | 91.9% | 27 | 55.5% | 11.2% | 33.3% |
-| Patram's confidence only | 91.1% | 19 | 35.5% | 31.2% | 33.3% |
-| Two readings agree, plus confidence | 96.8% | 9 | 47.5% | 19.2% | 33.3% |
-| **Our checker** | **94.3%** | **18** | **52.3%** | **4.3%** | **43.3%** |
+1. On Hugging Face, get access to [Patram1.5-7B](https://huggingface.co/bharatgenai/Patram1.5-7B) and make a read token.
+2. On Kaggle, upload `data/patram_demo_dataset.zip` as a dataset named `patram-demo-2`.
+3. Import `notebooks/04_demo.ipynb`. Choose **GPU T4 x2**, turn **Internet On**, add the `patram-demo-2` dataset, and add your token as a secret named `HF_TOKEN`.
+4. Choose **Run All**, wait about 5 minutes for Patram to load, and use the form at the bottom.
 
-Silent errors fall from 71 to 18, but this misses our 1% target clearly, and here the strictest simple rule does better on errors: 9, while accepting almost as much. Its price is sending more than four times as many fields to a person.
+Pick a document type, or choose "Something else" and type the names of the fields you want. A page takes from half a minute to two minutes. Please use public or invented documents only.
 
-CORD has no label for 264 of the 600 fields, often because the receipt does not print them. Any value accepted there counts as an error, and 15 of our 18 are of this kind. On the 336 labelled fields, 99.0% of accepted values are right (3 errors), but accepting everything is almost as good there (98.8%). So the hard part of CORD is noticing that something is *not* on the page.
+## How we got here, including a mistake
 
-We looked at the first 15 of these receipts afterwards. In 11, Patram took a printed amount from the wrong line, for example the total as the subtotal. One is a misread digit. In three, the accepted value is printed on the receipt but not labelled; we still count them as errors, because the rules were fixed. The full printout is in [results/cord_report.txt](results/cord_report.txt).
+- **Version 1** was locked on 25 Dec 2026 and scored on our 100 test documents.
+- **CORD test receipts.** We then scored version 1 on the 100 receipts of [CORD](https://huggingface.co/datasets/naver-clova-ix/cord-v2)'s test part, with rules written beforehand ([evaluate_cord.py](evaluate_cord.py)): 71 silent errors became 18. In 11 of the first 15 errors we looked at, Patram had taken an amount from the wrong line, for example the total as a subtotal that is not printed. That is why version 2 checks labels. Version 2 was not scored on these 100.
+- **A correction.** 100 of the first 202 practice documents were from SROIE's *test* part. They were not in our final test, but fitting on a benchmark's test data is against the hackathon rules, and our notes wrongly said they were only used to measure. We removed them and fitted version 1 again: 19 silent errors instead of 14 (CORD: 18 instead of 15). All numbers here are the corrected ones; the first ones are in [results/before_fix](results/before_fix).
+- **Version 2** practises on 322 documents: 72 generated ones, 100 receipts from SROIE's training part and 150 from CORD's training part, half of them damaged by us.
 
 ## What is in here
 
 | Path | What it is |
 |---|---|
 | `reproduce.py` | The one command that prints every result |
-| `evaluate.py`, `evaluate_cord.py` | The final test and the CORD test |
+| `evaluate2.py` | Version 2: the new test and our 100 test documents |
+| `evaluate.py`, `evaluate_cord.py` | Version 1: our 100 test documents and the CORD test part |
 | `src/` | Prompts, scoring, checker, live pipeline, document generator |
 | `notebooks/` | The Kaggle notebooks that ran Patram, 02 to 07. They say "send to Claude" where the next step used the output file |
 | `data/docs`, `data/fresh` | Our 120 generated documents, each in three conditions, with correct answers |
 | `data/*.jsonl` | Patram's saved answers with the probability of every token |
 | `results/` | Printout, metrics, every single decision, chart, hashes of the frozen files |
-| `results/first_round/` | An earlier round with a first version of the checker. Those pages later became practice documents |
+| `results/first_round/` | An earlier round with a first version of the checker. Its generated pages later became practice documents |
 | `make_kaggle_datasets.py` | Builds the Kaggle datasets for notebooks 02 and 03 |
 | `tests/` | Run with `python -m pytest` |
 

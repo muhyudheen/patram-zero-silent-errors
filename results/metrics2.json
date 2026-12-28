@@ -1,0 +1,485 @@
+{
+ "new test": {
+  "Accept everything": {
+   "fields": 600,
+   "accepted": 0.7,
+   "accuracy": 0.85,
+   "silent_errors": 63,
+   "review": 0.0,
+   "abstain": 0.3,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.8175298487057965,
+    0.87922815357697
+   ]
+  },
+  "Both answers agree": {
+   "fields": 600,
+   "accepted": 0.6,
+   "accuracy": 0.9305555555555556,
+   "silent_errors": 25,
+   "review": 0.1,
+   "abstain": 0.3,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.9075565338494949,
+    0.9536245705485131
+   ]
+  },
+  "Confidence cutoff": {
+   "fields": 600,
+   "accepted": 0.35,
+   "accuracy": 0.9428571428571428,
+   "silent_errors": 12,
+   "review": 0.35,
+   "abstain": 0.3,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.9116279069767442,
+    0.9719626168224299
+   ]
+  },
+  "Agree + confidence cutoff": {
+   "fields": 600,
+   "accepted": 0.395,
+   "accuracy": 0.9704641350210971,
+   "silent_errors": 7,
+   "review": 0.305,
+   "abstain": 0.3,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.9493670886075949,
+    0.9909101192924723
+   ]
+  },
+  "Version 1": {
+   "fields": 600,
+   "accepted": 0.5666666666666667,
+   "accuracy": 0.9441176470588235,
+   "silent_errors": 19,
+   "review": 0.04833333333333333,
+   "abstain": 0.385,
+   "right_but_withheld": 16,
+   "accuracy_95": [
+    0.9221145535087245,
+    0.965126303127506
+   ]
+  },
+  "Version 1 + new practice": {
+   "fields": 600,
+   "accepted": 0.5,
+   "accuracy": 0.9633333333333334,
+   "silent_errors": 11,
+   "review": 0.12,
+   "abstain": 0.38,
+   "right_but_withheld": 13,
+   "accuracy_95": [
+    0.9433962264150944,
+    0.9830508474576272
+   ]
+  },
+  "Version 2": {
+   "fields": 600,
+   "accepted": 0.5283333333333333,
+   "accuracy": 0.9684542586750788,
+   "silent_errors": 10,
+   "review": 0.07333333333333333,
+   "abstain": 0.3983333333333333,
+   "right_but_withheld": 13,
+   "accuracy_95": [
+    0.9493670886075949,
+    0.9863025386881107
+   ]
+  }
+ },
+ "new test, labelled": {
+  "Accept everything": {
+   "fields": 364,
+   "accepted": 0.9972527472527473,
+   "accuracy": 0.9834710743801653,
+   "silent_errors": 6,
+   "review": 0.0,
+   "abstain": 0.0027472527472527475,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.9683873836891078,
+    0.997134670487106
+   ]
+  },
+  "Both answers agree": {
+   "fields": 364,
+   "accepted": 0.9285714285714286,
+   "accuracy": 0.9911242603550295,
+   "silent_errors": 3,
+   "review": 0.06868131868131869,
+   "abstain": 0.0027472527472527475,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.979882150687662,
+    1.0
+   ]
+  },
+  "Confidence cutoff": {
+   "fields": 364,
+   "accepted": 0.5467032967032966,
+   "accuracy": 0.9949748743718593,
+   "silent_errors": 1,
+   "review": 0.45054945054945056,
+   "abstain": 0.0027472527472527475,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.9839550629636019,
+    1.0
+   ]
+  },
+  "Agree + confidence cutoff": {
+   "fields": 364,
+   "accepted": 0.6346153846153846,
+   "accuracy": 0.9956709956709957,
+   "silent_errors": 1,
+   "review": 0.3626373626373626,
+   "abstain": 0.0027472527472527475,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.9867241887905605,
+    1.0
+   ]
+  },
+  "Version 1": {
+   "fields": 364,
+   "accepted": 0.8901098901098901,
+   "accuracy": 0.9907407407407407,
+   "silent_errors": 3,
+   "review": 0.06043956043956044,
+   "abstain": 0.04945054945054945,
+   "right_but_withheld": 16,
+   "accuracy_95": [
+    0.9789758035981602,
+    1.0
+   ]
+  },
+  "Version 1 + new practice": {
+   "fields": 364,
+   "accepted": 0.8021978021978022,
+   "accuracy": 0.9897260273972602,
+   "silent_errors": 3,
+   "review": 0.1565934065934066,
+   "abstain": 0.04120879120879121,
+   "right_but_withheld": 13,
+   "accuracy_95": [
+    0.9766647157190635,
+    1.0
+   ]
+  },
+  "Version 2": {
+   "fields": 364,
+   "accepted": 0.8516483516483516,
+   "accuracy": 0.9903225806451613,
+   "silent_errors": 3,
+   "review": 0.1043956043956044,
+   "abstain": 0.04395604395604396,
+   "right_but_withheld": 13,
+   "accuracy_95": [
+    0.9778481012658228,
+    1.0
+   ]
+  }
+ },
+ "new test, by field": {
+  "subtotal_amount": {
+   "Version 2": {
+    "fields": 100,
+    "accepted": 0.62,
+    "accuracy": 1.0,
+    "silent_errors": 0,
+    "review": 0.11,
+    "abstain": 0.27,
+    "right_but_withheld": 2,
+    "accuracy_95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "tax_amount": {
+   "Version 2": {
+    "fields": 100,
+    "accepted": 0.36,
+    "accuracy": 1.0,
+    "silent_errors": 0,
+    "review": 0.1,
+    "abstain": 0.54,
+    "right_but_withheld": 6,
+    "accuracy_95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "service_charge": {
+   "Version 2": {
+    "fields": 100,
+    "accepted": 0.14,
+    "accuracy": 0.9285714285714286,
+    "silent_errors": 1,
+    "review": 0.02,
+    "abstain": 0.84,
+    "right_but_withheld": 1,
+    "accuracy_95": [
+     NaN,
+     NaN
+    ]
+   }
+  },
+  "total_amount": {
+   "Version 2": {
+    "fields": 100,
+    "accepted": 0.88,
+    "accuracy": 1.0,
+    "silent_errors": 0,
+    "review": 0.11,
+    "abstain": 0.01,
+    "right_but_withheld": 1,
+    "accuracy_95": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "cash_amount_paid": {
+   "Version 2": {
+    "fields": 100,
+    "accepted": 0.63,
+    "accuracy": 0.8571428571428572,
+    "silent_errors": 9,
+    "review": 0.07,
+    "abstain": 0.3,
+    "right_but_withheld": 1,
+    "accuracy_95": [
+     0.7666666666666667,
+     0.9402985074626866
+    ]
+   }
+  },
+  "change_amount": {
+   "Version 2": {
+    "fields": 100,
+    "accepted": 0.54,
+    "accuracy": 1.0,
+    "silent_errors": 0,
+    "review": 0.03,
+    "abstain": 0.43,
+    "right_but_withheld": 2,
+    "accuracy_95": [
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "final test, seen before": {
+  "Accept everything": {
+   "fields": 1710,
+   "accepted": 0.9608187134502923,
+   "accuracy": 0.8618381010346926,
+   "silent_errors": 227,
+   "review": 0.0,
+   "abstain": 0.0391812865497076,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.8280102454858997,
+    0.8947958124738149
+   ]
+  },
+  "Both answers agree": {
+   "fields": 1710,
+   "accepted": 0.8461988304093567,
+   "accuracy": 0.944713199723566,
+   "silent_errors": 80,
+   "review": 0.11461988304093568,
+   "abstain": 0.0391812865497076,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.9292903748467333,
+    0.9586515087255956
+   ]
+  },
+  "Confidence cutoff": {
+   "fields": 1710,
+   "accepted": 0.4614035087719298,
+   "accuracy": 0.9885931558935361,
+   "silent_errors": 9,
+   "review": 0.4994152046783626,
+   "abstain": 0.0391812865497076,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.976141812975872,
+    0.9976612262363225
+   ]
+  },
+  "Agree + confidence cutoff": {
+   "fields": 1710,
+   "accepted": 0.5953216374269006,
+   "accuracy": 0.9980353634577603,
+   "silent_errors": 2,
+   "review": 0.3654970760233918,
+   "abstain": 0.0391812865497076,
+   "right_but_withheld": 0,
+   "accuracy_95": [
+    0.9949659128817221,
+    1.0
+   ]
+  },
+  "Version 1": {
+   "fields": 1710,
+   "accepted": 0.7923976608187134,
+   "accuracy": 0.9859778597785978,
+   "silent_errors": 19,
+   "review": 0.06140350877192982,
+   "abstain": 0.14619883040935672,
+   "right_but_withheld": 26,
+   "accuracy_95": [
+    0.9791486356553387,
+    0.9914080118231408
+   ]
+  },
+  "Version 1 + new practice": {
+   "fields": 1710,
+   "accepted": 0.6935672514619883,
+   "accuracy": 0.9957841483979764,
+   "silent_errors": 5,
+   "review": 0.15497076023391812,
+   "abstain": 0.15146198830409358,
+   "right_but_withheld": 34,
+   "accuracy_95": [
+    0.9917827349855105,
+    0.9990611425562722
+   ]
+  },
+  "Version 2": {
+   "fields": 1710,
+   "accepted": 0.7210526315789474,
+   "accuracy": 0.9951338199513382,
+   "silent_errors": 6,
+   "review": 0.12222222222222222,
+   "abstain": 0.1567251461988304,
+   "right_but_withheld": 42,
+   "accuracy_95": [
+    0.991210507506727,
+    0.9984581868966137
+   ]
+  }
+ },
+ "final test, clean": {
+  "Version 1": {
+   "fields": 490,
+   "accepted": 0.9346938775510204,
+   "accuracy": 0.9978165938864629,
+   "silent_errors": 1,
+   "review": 0.02857142857142857,
+   "abstain": 0.036734693877551024,
+   "right_but_withheld": 1,
+   "accuracy_95": [
+    0.9932584269662922,
+    1.0
+   ]
+  },
+  "Version 2": {
+   "fields": 490,
+   "accepted": 0.9163265306122449,
+   "accuracy": 0.9977728285077951,
+   "silent_errors": 1,
+   "review": 0.044897959183673466,
+   "abstain": 0.03877551020408163,
+   "right_but_withheld": 4,
+   "accuracy_95": [
+    0.993103448275862,
+    1.0
+   ]
+  }
+ },
+ "final test, moderate": {
+  "Version 1": {
+   "fields": 490,
+   "accepted": 0.9020408163265307,
+   "accuracy": 0.997737556561086,
+   "silent_errors": 1,
+   "review": 0.05102040816326531,
+   "abstain": 0.04693877551020408,
+   "right_but_withheld": 2,
+   "accuracy_95": [
+    0.9931030510090577,
+    1.0
+   ]
+  },
+  "Version 2": {
+   "fields": 490,
+   "accepted": 0.8653061224489796,
+   "accuracy": 1.0,
+   "silent_errors": 0,
+   "review": 0.07346938775510205,
+   "abstain": 0.061224489795918366,
+   "right_but_withheld": 6,
+   "accuracy_95": [
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "final test, severe": {
+  "Version 1": {
+   "fields": 490,
+   "accepted": 0.4816326530612245,
+   "accuracy": 0.9703389830508474,
+   "silent_errors": 7,
+   "review": 0.10204081632653061,
+   "abstain": 0.4163265306122449,
+   "right_but_withheld": 21,
+   "accuracy_95": [
+    0.9460751192368839,
+    0.988462643678161
+   ]
+  },
+  "Version 2": {
+   "fields": 490,
+   "accepted": 0.4163265306122449,
+   "accuracy": 0.9852941176470589,
+   "silent_errors": 3,
+   "review": 0.16326530612244897,
+   "abstain": 0.4204081632653061,
+   "right_but_withheld": 27,
+   "accuracy_95": [
+    0.9675919669669669,
+    1.0
+   ]
+  }
+ },
+ "final test, real": {
+  "Version 1": {
+   "fields": 240,
+   "accepted": 0.9125,
+   "accuracy": 0.954337899543379,
+   "silent_errors": 10,
+   "review": 0.06666666666666667,
+   "abstain": 0.020833333333333332,
+   "right_but_withheld": 2,
+   "accuracy_95": [
+    0.9276018099547512,
+    0.9778761061946902
+   ]
+  },
+  "Version 2": {
+   "fields": 240,
+   "accepted": 0.65,
+   "accuracy": 0.9871794871794872,
+   "silent_errors": 2,
+   "review": 0.29583333333333334,
+   "abstain": 0.05416666666666667,
+   "right_but_withheld": 5,
+   "accuracy_95": [
+    0.9675324675324676,
+    1.0
+   ]
+  }
+ }
+}
