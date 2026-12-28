@@ -1,0 +1,1478 @@
+{
+"cord_test_000": {
+"subtotal_amount": [
+60000.0
+],
+"tax_amount": [
+5455.0
+],
+"service_charge": [],
+"total_amount": [
+60000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_001": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+91000.0
+],
+"cash_amount_paid": [
+91000.0
+],
+"change_amount": []
+},
+"cord_test_002": {
+"subtotal_amount": [
+28000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+28000.0
+],
+"cash_amount_paid": [
+100000.0
+],
+"change_amount": [
+72000.0
+]
+},
+"cord_test_003": {
+"subtotal_amount": [
+11000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+11000.0
+],
+"cash_amount_paid": [
+11000.0
+],
+"change_amount": []
+},
+"cord_test_004": {
+"subtotal_amount": [
+194000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+174600.0
+],
+"cash_amount_paid": [
+200000.0
+],
+"change_amount": [
+25400.0
+]
+},
+"cord_test_005": {
+"subtotal_amount": [
+28182.0
+],
+"tax_amount": [
+2818.0
+],
+"service_charge": [],
+"total_amount": [
+31000.0
+],
+"cash_amount_paid": [
+31000.0
+],
+"change_amount": []
+},
+"cord_test_006": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+46000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+4000.0
+]
+},
+"cord_test_007": {
+"subtotal_amount": [
+100909.0
+],
+"tax_amount": [
+10091.0
+],
+"service_charge": [],
+"total_amount": [
+111000.0
+],
+"cash_amount_paid": [
+111000.0
+],
+"change_amount": []
+},
+"cord_test_008": {
+"subtotal_amount": [
+45455.0
+],
+"tax_amount": [
+4545.0
+],
+"service_charge": [],
+"total_amount": [
+50000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_009": {
+"subtotal_amount": [
+36000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+14000.0
+]
+},
+"cord_test_010": {
+"subtotal_amount": [
+17000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+17000.0
+],
+"cash_amount_paid": [
+20000.0
+],
+"change_amount": [
+3000.0
+]
+},
+"cord_test_011": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+230000.0
+],
+"cash_amount_paid": [
+230000.0
+],
+"change_amount": [
+0.0
+]
+},
+"cord_test_012": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+120000.0
+],
+"cash_amount_paid": [],
+"change_amount": [
+0.0
+]
+},
+"cord_test_013": {
+"subtotal_amount": [
+46636.0,
+46636.0
+],
+"tax_amount": [
+4664.0
+],
+"service_charge": [],
+"total_amount": [
+51300.0
+],
+"cash_amount_paid": [
+52000.0
+],
+"change_amount": [
+700.0
+]
+},
+"cord_test_014": {
+"subtotal_amount": [
+238000.0
+],
+"tax_amount": [
+25585.0
+],
+"service_charge": [
+17850.0
+],
+"total_amount": [
+281435.0
+],
+"cash_amount_paid": [
+200000.0
+],
+"change_amount": [
+18565.0
+]
+},
+"cord_test_015": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+63000.0
+],
+"cash_amount_paid": [
+70000.0
+],
+"change_amount": [
+7000.0
+]
+},
+"cord_test_016": {
+"subtotal_amount": [
+63636.0
+],
+"tax_amount": [
+6364.0
+],
+"service_charge": [],
+"total_amount": [
+70000.0
+],
+"cash_amount_paid": [
+100000.0
+],
+"change_amount": [
+30000.0
+]
+},
+"cord_test_017": {
+"subtotal_amount": [
+91000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+91000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_018": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+156000.0
+],
+"cash_amount_paid": [
+156000.0
+],
+"change_amount": [
+0.0
+]
+},
+"cord_test_019": {
+"subtotal_amount": [
+160000.0
+],
+"tax_amount": [
+16000.0
+],
+"service_charge": [],
+"total_amount": [
+176000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_020": {
+"subtotal_amount": [
+325600.0
+],
+"tax_amount": [
+34351.0
+],
+"service_charge": [
+17908.0
+],
+"total_amount": [
+377859.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_021": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+38000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+12000.0
+]
+},
+"cord_test_022": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+40000.0
+],
+"cash_amount_paid": [
+100000.0
+],
+"change_amount": [
+60000.0
+]
+},
+"cord_test_023": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+63000.0
+],
+"cash_amount_paid": [
+70000.0
+],
+"change_amount": [
+7000.0
+]
+},
+"cord_test_024": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+118000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_025": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+43000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+7000.0
+]
+},
+"cord_test_026": {
+"subtotal_amount": [
+138000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+138000.0
+],
+"cash_amount_paid": [
+138000.0
+],
+"change_amount": [
+0.0
+]
+},
+"cord_test_027": {
+"subtotal_amount": [
+56000.0
+],
+"tax_amount": [
+5600.0
+],
+"service_charge": [],
+"total_amount": [
+61600.0
+],
+"cash_amount_paid": [
+61600.0
+],
+"change_amount": []
+},
+"cord_test_028": {
+"subtotal_amount": [
+369000.0
+],
+"tax_amount": [
+38745.0
+],
+"service_charge": [
+18450.0
+],
+"total_amount": [
+426195.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_029": {
+"subtotal_amount": [
+132636.0
+],
+"tax_amount": [
+13264.0
+],
+"service_charge": [],
+"total_amount": [
+145900.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_030": {
+"subtotal_amount": [
+28636.0
+],
+"tax_amount": [
+2864.0
+],
+"service_charge": [],
+"total_amount": [
+31500.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+18500.0
+]
+},
+"cord_test_031": {
+"subtotal_amount": [
+85500.0
+],
+"tax_amount": [
+18126.0
+],
+"service_charge": [
+10260.0
+],
+"total_amount": [
+113886.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_032": {
+"subtotal_amount": [
+24000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+24000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+26000.0
+]
+},
+"cord_test_033": {
+"subtotal_amount": [
+117500.0
+],
+"tax_amount": [
+19557.0
+],
+"service_charge": [
+11070.0
+],
+"total_amount": [
+148127.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_034": {
+"subtotal_amount": [
+85000.0
+],
+"tax_amount": [
+8500.0
+],
+"service_charge": [],
+"total_amount": [
+93500.0
+],
+"cash_amount_paid": [
+100000.0
+],
+"change_amount": [
+6500.0
+]
+},
+"cord_test_035": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+54000.0
+],
+"cash_amount_paid": [
+104000.0
+],
+"change_amount": [
+50000.0
+]
+},
+"cord_test_036": {
+"subtotal_amount": [
+40000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+40000.0
+],
+"cash_amount_paid": [
+100000.0
+],
+"change_amount": [
+60000.0
+]
+},
+"cord_test_037": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+30000.0
+]
+},
+"cord_test_038": {
+"subtotal_amount": [
+561800.0
+],
+"tax_amount": [
+60394.0
+],
+"service_charge": [
+42135.0
+],
+"total_amount": [
+664329.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_039": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_040": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+68000.0
+],
+"cash_amount_paid": [
+100000.0
+],
+"change_amount": [
+32000.0
+]
+},
+"cord_test_041": {
+"subtotal_amount": [
+316017.0
+],
+"tax_amount": [],
+"service_charge": [
+48982.68
+],
+"total_amount": [
+365000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_042": {
+"subtotal_amount": [
+15000.0
+],
+"tax_amount": [
+1500.0
+],
+"service_charge": [],
+"total_amount": [
+16500.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+33500.0
+]
+},
+"cord_test_043": {
+"subtotal_amount": [
+165000.0
+],
+"tax_amount": [
+15000.0
+],
+"service_charge": [],
+"total_amount": [
+165000.0
+],
+"cash_amount_paid": [
+200000.0
+],
+"change_amount": [
+35000.0
+]
+},
+"cord_test_044": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+30000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+20000.0
+]
+},
+"cord_test_045": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+88000.0
+],
+"cash_amount_paid": [
+88000.0
+],
+"change_amount": [
+0.0
+]
+},
+"cord_test_046": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+40000.0
+],
+"cash_amount_paid": [
+40000.0
+],
+"change_amount": [
+0.0
+]
+},
+"cord_test_047": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+63000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_048": {
+"subtotal_amount": [
+22728.0
+],
+"tax_amount": [
+2272.0
+],
+"service_charge": [],
+"total_amount": [
+25000.0
+],
+"cash_amount_paid": [
+100000.0
+],
+"change_amount": [
+75000.0
+]
+},
+"cord_test_049": {
+"subtotal_amount": [
+23000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+23000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+27000.0
+]
+},
+"cord_test_050": {
+"subtotal_amount": [
+17727.0
+],
+"tax_amount": [
+1773.0
+],
+"service_charge": [],
+"total_amount": [
+19500.0
+],
+"cash_amount_paid": [
+100000.0
+],
+"change_amount": [
+80500.0
+]
+},
+"cord_test_051": {
+"subtotal_amount": [
+303646.0
+],
+"tax_amount": [
+30365.0
+],
+"service_charge": [],
+"total_amount": [
+334000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_052": {
+"subtotal_amount": [
+40000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+40000.0
+],
+"cash_amount_paid": [
+100000.0
+],
+"change_amount": [
+60000.0
+]
+},
+"cord_test_053": {
+"subtotal_amount": [
+107000.0
+],
+"tax_amount": [
+11235.0
+],
+"service_charge": [
+5350.0
+],
+"total_amount": [
+123585.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_054": {
+"subtotal_amount": [
+10000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+10000.0
+],
+"cash_amount_paid": [
+10000.0
+],
+"change_amount": []
+},
+"cord_test_055": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+54000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_056": {
+"subtotal_amount": [
+8181.0
+],
+"tax_amount": [
+818.0
+],
+"service_charge": [],
+"total_amount": [
+8999.0
+],
+"cash_amount_paid": [
+10000.0
+],
+"change_amount": [
+1001.0
+]
+},
+"cord_test_057": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [],
+"cash_amount_paid": [
+42000.0
+],
+"change_amount": []
+},
+"cord_test_058": {
+"subtotal_amount": [
+55000.0
+],
+"tax_amount": [
+5500.0
+],
+"service_charge": [],
+"total_amount": [
+60500.0
+],
+"cash_amount_paid": [
+100000.0,
+100000.0
+],
+"change_amount": [
+39500.0
+]
+},
+"cord_test_059": {
+"subtotal_amount": [
+618490.0
+],
+"tax_amount": [
+61849.0
+],
+"service_charge": [],
+"total_amount": [
+680500.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_060": {
+"subtotal_amount": [
+26250.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+26250.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_061": {
+"subtotal_amount": [
+24500.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+24500.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_062": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+48000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+2000.0
+]
+},
+"cord_test_063": {
+"subtotal_amount": [
+57000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+57000.0
+],
+"cash_amount_paid": [
+60000.0
+],
+"change_amount": [
+3000.0
+]
+},
+"cord_test_064": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+16000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+34000.0
+]
+},
+"cord_test_065": {
+"subtotal_amount": [
+13000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+13000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_066": {
+"subtotal_amount": [
+36364.0
+],
+"tax_amount": [
+3636.0
+],
+"service_charge": [],
+"total_amount": [
+40000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+10000.0
+]
+},
+"cord_test_067": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+9500.0
+],
+"cash_amount_paid": [
+9500.0
+],
+"change_amount": []
+},
+"cord_test_068": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+20000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+30000.0
+]
+},
+"cord_test_069": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+74000.0
+],
+"cash_amount_paid": [
+100000.0
+],
+"change_amount": [
+26000.0
+]
+},
+"cord_test_070": {
+"subtotal_amount": [
+1343000.0
+],
+"tax_amount": [
+142358.0
+],
+"service_charge": [
+80580.0
+],
+"total_amount": [
+1565938.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_071": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+198000.0
+],
+"cash_amount_paid": [
+200200.0
+],
+"change_amount": [
+22000.0
+]
+},
+"cord_test_072": {
+"subtotal_amount": [
+15909.0
+],
+"tax_amount": [
+1591.0
+],
+"service_charge": [],
+"total_amount": [
+17500.0
+],
+"cash_amount_paid": [
+20000.0
+],
+"change_amount": [
+2500.0
+]
+},
+"cord_test_073": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+22000.0
+],
+"cash_amount_paid": [
+25000.0
+],
+"change_amount": [
+3000.0
+]
+},
+"cord_test_074": {
+"subtotal_amount": [
+278000.0
+],
+"tax_amount": [
+30024.0
+],
+"service_charge": [
+22240.0
+],
+"total_amount": [
+330264.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_075": {
+"subtotal_amount": [
+256363.0
+],
+"tax_amount": [
+25637.0
+],
+"service_charge": [],
+"total_amount": [
+282000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_076": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [],
+"cash_amount_paid": [
+110000.0
+],
+"change_amount": []
+},
+"cord_test_077": {
+"subtotal_amount": [
+17000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+17000.0
+],
+"cash_amount_paid": [
+22000.0
+],
+"change_amount": [
+5000.0
+]
+},
+"cord_test_078": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+30000.0
+],
+"cash_amount_paid": [
+30000.0
+],
+"change_amount": [
+0.0
+]
+},
+"cord_test_079": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+22000.0
+],
+"cash_amount_paid": [
+22000.0
+],
+"change_amount": []
+},
+"cord_test_080": {
+"subtotal_amount": [
+25000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+25000.0
+],
+"cash_amount_paid": [
+25000.0
+],
+"change_amount": [
+0.0
+]
+},
+"cord_test_081": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+50000.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_082": {
+"subtotal_amount": [
+385000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+385000.0
+],
+"cash_amount_paid": [],
+"change_amount": [
+0.0
+]
+},
+"cord_test_083": {
+"subtotal_amount": [
+20909.0
+],
+"tax_amount": [
+2091.0
+],
+"service_charge": [],
+"total_amount": [
+23000.0
+],
+"cash_amount_paid": [
+25000.0
+],
+"change_amount": [
+2000.0
+]
+},
+"cord_test_084": {
+"subtotal_amount": [
+36000.0
+],
+"tax_amount": [
+3600.0
+],
+"service_charge": [],
+"total_amount": [
+39600.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_085": {
+"subtotal_amount": [
+179500.0
+],
+"tax_amount": [
+17950.0
+],
+"service_charge": [],
+"total_amount": [
+197450.0
+],
+"cash_amount_paid": [
+197450.0
+],
+"change_amount": []
+},
+"cord_test_086": {
+"subtotal_amount": [
+22000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+22000.0
+],
+"cash_amount_paid": [
+52000.0
+],
+"change_amount": [
+30000.0
+]
+},
+"cord_test_087": {
+"subtotal_amount": [
+36500.0
+],
+"tax_amount": [
+3650.0
+],
+"service_charge": [],
+"total_amount": [
+40150.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_088": {
+"subtotal_amount": [
+47000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+47000.0
+],
+"cash_amount_paid": [],
+"change_amount": [
+0.0
+]
+},
+"cord_test_089": {
+"subtotal_amount": [
+40000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+40000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+10000.0
+]
+},
+"cord_test_090": {
+"subtotal_amount": [
+26818.0
+],
+"tax_amount": [
+2681.0
+],
+"service_charge": [],
+"total_amount": [
+29500.0
+],
+"cash_amount_paid": [
+29500.0
+],
+"change_amount": []
+},
+"cord_test_091": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+21000.0
+],
+"cash_amount_paid": [
+30000.0
+],
+"change_amount": [
+9000.0
+]
+},
+"cord_test_092": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+240000.0
+],
+"cash_amount_paid": [
+250000.0
+],
+"change_amount": [
+10000.0
+]
+},
+"cord_test_093": {
+"subtotal_amount": [
+16363.0
+],
+"tax_amount": [
+1636.0
+],
+"service_charge": [],
+"total_amount": [
+17999.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_094": {
+"subtotal_amount": [
+119000.0
+],
+"tax_amount": [
+12733.0
+],
+"service_charge": [
+8330.0
+],
+"total_amount": [
+140063.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_095": {
+"subtotal_amount": [
+56181.0
+],
+"tax_amount": [
+5618.0
+],
+"service_charge": [],
+"total_amount": [
+61799.0
+],
+"cash_amount_paid": [
+62000.0,
+201.0
+],
+"change_amount": []
+},
+"cord_test_096": {
+"subtotal_amount": [
+41000.0
+],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+41000.0
+],
+"cash_amount_paid": [
+50000.0
+],
+"change_amount": [
+9000.0
+]
+},
+"cord_test_097": {
+"subtotal_amount": [],
+"tax_amount": [],
+"service_charge": [],
+"total_amount": [
+55000.0
+],
+"cash_amount_paid": [
+55000.0
+],
+"change_amount": []
+},
+"cord_test_098": {
+"subtotal_amount": [
+215000.0
+],
+"tax_amount": [
+22790.0
+],
+"service_charge": [
+12900.0
+],
+"total_amount": [
+250690.0
+],
+"cash_amount_paid": [],
+"change_amount": []
+},
+"cord_test_099": {
+"subtotal_amount": [
+68180.0
+],
+"tax_amount": [
+6818.0,
+0.0
+],
+"service_charge": [],
+"total_amount": [
+75000.0
+],
+"cash_amount_paid": [
+0.0
+],
+"change_amount": [
+0.0
+]
+}
+}

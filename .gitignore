@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+data/patram_docs_dataset.zip
+data/patram_second_look_dataset.zip

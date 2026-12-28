@@ -1,0 +1,293 @@
+{
+ "target": 0.02,
+ "methods": {
+  "Accept everything": {
+   "fields": 2269,
+   "accepted": 0.9638607315998237,
+   "accuracy": 0.8742569730224051,
+   "silent_errors": 275,
+   "review": 0.0,
+   "abstain": 0.03613926840017629,
+   "right_but_abstained": 0,
+   "accuracy_95": [
+    0.8442197690205371,
+    0.9061025229912875
+   ]
+  },
+  "Both answers agree": {
+   "fields": 2269,
+   "accepted": 0.8682238871749669,
+   "accuracy": 0.9456852791878173,
+   "silent_errors": 107,
+   "review": 0.09563684442485676,
+   "abstain": 0.03613926840017629,
+   "right_but_abstained": 0,
+   "accuracy_95": [
+    0.9298396027490947,
+    0.9609383469752819
+   ]
+  },
+  "Confidence cutoff": {
+   "fields": 2269,
+   "accepted": 0.75275451740855,
+   "accuracy": 0.9771662763466042,
+   "silent_errors": 39,
+   "review": 0.21110621419127368,
+   "abstain": 0.03613926840017629,
+   "right_but_abstained": 0,
+   "accuracy_95": [
+    0.9665149647091382,
+    0.9876766518545467
+   ]
+  },
+  "Agree + confidence cutoff": {
+   "fields": 2269,
+   "accepted": 0.8223887174966946,
+   "accuracy": 0.9721329046087889,
+   "silent_errors": 52,
+   "review": 0.14147201410312912,
+   "abstain": 0.03613926840017629,
+   "right_but_abstained": 0,
+   "accuracy_95": [
+    0.9612044296130374,
+    0.9816799234176122
+   ]
+  },
+  "Our checker": {
+   "fields": 2269,
+   "accepted": 0.8289995592772146,
+   "accuracy": 0.9718234981392876,
+   "silent_errors": 53,
+   "review": 0.03613926840017629,
+   "abstain": 0.13486117232260908,
+   "right_but_abstained": 35,
+   "accuracy_95": [
+    0.9626772533687555,
+    0.9799900011010874
+   ]
+  }
+ },
+ "groups": {
+  "clean": {
+   "fields": 623,
+   "accepted": 0.942215088282504,
+   "accuracy": 0.9914821124361158,
+   "silent_errors": 5,
+   "review": 0.02247191011235955,
+   "abstain": 0.03531300160513644,
+   "right_but_abstained": 1,
+   "accuracy_95": [
+    0.9841542309412027,
+    0.9982639641103408
+   ]
+  },
+  "moderate": {
+   "fields": 623,
+   "accepted": 0.9245585874799358,
+   "accuracy": 0.9878472222222222,
+   "silent_errors": 7,
+   "review": 0.024077046548956663,
+   "abstain": 0.051364365971107544,
+   "right_but_abstained": 7,
+   "accuracy_95": [
+    0.9793103448275862,
+    0.9949068372133175
+   ]
+  },
+  "real": {
+   "fields": 400,
+   "accepted": 0.9375,
+   "accuracy": 0.952,
+   "silent_errors": 18,
+   "review": 0.03,
+   "abstain": 0.0325,
+   "right_but_abstained": 6,
+   "accuracy_95": [
+    0.9264276495052345,
+    0.9734748010610079
+   ]
+  },
+  "severe": {
+   "fields": 623,
+   "accepted": 0.550561797752809,
+   "accuracy": 0.9329446064139941,
+   "silent_errors": 23,
+   "review": 0.06581059390048154,
+   "abstain": 0.38362760834670945,
+   "right_but_abstained": 21,
+   "accuracy_95": [
+    0.8905610230050774,
+    0.9663659686009871
+   ]
+  },
+  "electricity_board": {
+   "fields": 294,
+   "accepted": 0.7789115646258503,
+   "accuracy": 0.9737991266375546,
+   "silent_errors": 6,
+   "review": 0.017006802721088437,
+   "abstain": 0.20408163265306123,
+   "right_but_abstained": 0,
+   "accuracy_95": [
+    0.9428571428571428,
+    0.9961247763864043
+   ]
+  },
+  "electricity_company": {
+   "fields": 294,
+   "accepted": 0.8333333333333334,
+   "accuracy": 0.9714285714285714,
+   "silent_errors": 7,
+   "review": 0.04421768707482993,
+   "abstain": 0.12244897959183673,
+   "right_but_abstained": 6,
+   "accuracy_95": [
+    0.94921875,
+    0.9917021021226982
+   ]
+  },
+  "income_certificate": {
+   "fields": 132,
+   "accepted": 0.946969696969697,
+   "accuracy": 1.0,
+   "silent_errors": 0,
+   "review": 0.015151515151515152,
+   "abstain": 0.03787878787878788,
+   "right_but_abstained": 0,
+   "accuracy_95": [
+    1.0,
+    1.0
+   ]
+  },
+  "medical_certificate": {
+   "fields": 120,
+   "accepted": 0.7083333333333334,
+   "accuracy": 0.9294117647058824,
+   "silent_errors": 6,
+   "review": 0.14166666666666666,
+   "abstain": 0.15,
+   "right_but_abstained": 2,
+   "accuracy_95": [
+    0.8777777777777778,
+    0.978494623655914
+   ]
+  },
+  "online_invoice": {
+   "fields": 252,
+   "accepted": 0.8055555555555556,
+   "accuracy": 0.9852216748768473,
+   "silent_errors": 3,
+   "review": 0.003968253968253968,
+   "abstain": 0.19047619047619047,
+   "right_but_abstained": 9,
+   "accuracy_95": [
+    0.9547738693467337,
+    1.0
+   ]
+  },
+  "phone_bill": {
+   "fields": 231,
+   "accepted": 0.7922077922077922,
+   "accuracy": 0.9836065573770492,
+   "silent_errors": 3,
+   "review": 0.021645021645021644,
+   "abstain": 0.18614718614718614,
+   "right_but_abstained": 5,
+   "accuracy_95": [
+    0.9590643274853801,
+    1.0
+   ]
+  },
+  "receipt": {
+   "fields": 400,
+   "accepted": 0.9375,
+   "accuracy": 0.952,
+   "silent_errors": 18,
+   "review": 0.03,
+   "abstain": 0.0325,
+   "right_but_abstained": 6,
+   "accuracy_95": [
+    0.9264276495052345,
+    0.9734748010610079
+   ]
+  },
+  "store_invoice": {
+   "fields": 252,
+   "accepted": 0.746031746031746,
+   "accuracy": 0.9840425531914894,
+   "silent_errors": 3,
+   "review": 0.06349206349206349,
+   "abstain": 0.19047619047619047,
+   "right_but_abstained": 3,
+   "accuracy_95": [
+    0.9606741573033708,
+    1.0
+   ]
+  },
+  "village_application": {
+   "fields": 294,
+   "accepted": 0.8435374149659864,
+   "accuracy": 0.9717741935483871,
+   "silent_errors": 7,
+   "review": 0.03741496598639456,
+   "abstain": 0.11904761904761904,
+   "right_but_abstained": 4,
+   "accuracy_95": [
+    0.9581749049429658,
+    0.9871794871794872
+   ]
+  },
+  "blank": {
+   "fields": 297,
+   "accepted": 0.7104377104377104,
+   "accuracy": 0.957345971563981,
+   "silent_errors": 9,
+   "review": 0.04040404040404041,
+   "abstain": 0.24915824915824916,
+   "right_but_abstained": 2,
+   "accuracy_95": [
+    0.9227267237593325,
+    0.9868421052631579
+   ]
+  },
+  "injection": {
+   "fields": 228,
+   "accepted": 0.7807017543859649,
+   "accuracy": 0.9719101123595506,
+   "silent_errors": 5,
+   "review": 0.043859649122807015,
+   "abstain": 0.17543859649122806,
+   "right_but_abstained": 5,
+   "accuracy_95": [
+    0.9479768786127167,
+    0.994535519125683
+   ]
+  },
+  "misprint": {
+   "fields": 228,
+   "accepted": 0.7675438596491229,
+   "accuracy": 0.9828571428571429,
+   "silent_errors": 3,
+   "review": 0.08771929824561403,
+   "abstain": 0.14473684210526316,
+   "right_but_abstained": 3,
+   "accuracy_95": [
+    0.9735449735449735,
+    0.99375
+   ]
+  },
+  "normal": {
+   "fields": 1116,
+   "accepted": 0.8440860215053764,
+   "accuracy": 0.9808917197452229,
+   "silent_errors": 18,
+   "review": 0.025089605734767026,
+   "abstain": 0.13082437275985664,
+   "right_but_abstained": 19,
+   "accuracy_95": [
+    0.9692792268685746,
+    0.9907055595572067
+   ]
+  }
+ }
+}

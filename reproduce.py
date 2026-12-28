@@ -1,0 +1,54 @@
+"""One command for every number we report: python reproduce.py
+
+Works from Patram's saved answers, so it needs no GPU and takes under a minute. It
+1. checks that the checker and the scoring rules are still the files we froze before the final test,
+2. runs the evaluation and compares the printout with the one we submitted,
+3. scores the CORD receipts, if data/patram_cord.jsonl is there,
+4. draws the chart in the write-up.
+"""
+import hashlib
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+WRITTEN_BY_US = {"src/voter_settings.json"}  # evaluate.py writes this one again, with the line endings of your system
+
+
+def frozen(name, want):
+    data = (ROOT / name).read_bytes()
+    unix = data.replace(b"\r\n", b"\n")
+    return want in {hashlib.sha256(d).hexdigest() for d in (data, unix, unix.replace(b"\n", b"\r\n"))}
+
+
+def run(script):
+    out = subprocess.run([sys.executable, "-X", "utf8", str(ROOT / script)], cwd=ROOT, capture_output=True, encoding="utf-8",
+                         env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+    print(out.stdout, flush=True)
+    if out.returncode:
+        sys.exit(f"{script} failed:\n{out.stderr}")
+    return out.stdout
+
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    pairs = [line.split(" *") for f in ("frozen.txt", "frozen_cord.txt") for line in (ROOT / "results" / f).read_text().splitlines()]
+    changed = [name for want, name in pairs if name not in WRITTEN_BY_US and not frozen(name, want)]
+    print("FROZEN FILES:", f"CHANGED since the freeze: {changed}" if changed else "unchanged since the freeze", "\n")
+
+    print("=== FINAL TEST ===\n")
+    lines = lambda text: [line.rstrip() for line in text.strip().splitlines()]
+    same = lines(run("evaluate.py")) == lines((ROOT / "results/final_report.txt").read_text(encoding="utf-8"))
+    print("REPRODUCED: identical to the report we submitted.\n" if same else
+          "NOT IDENTICAL to results/final_report.txt. Check that you installed the versions in requirements.txt.\n")
+
+    if (ROOT / "data/patram_cord.jsonl").exists():
+        print("=== SECOND BENCHMARK: CORD ===\n")
+        run("evaluate_cord.py")
+    run("make_chart.py")
+    sys.exit(1 if changed or not same else 0)
+
+
+if __name__ == "__main__":
+    main()

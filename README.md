@@ -1,0 +1,76 @@
+# Zero silent errors with Patram 1.5
+
+Patram 1.5 reads a document. Our checker then decides for every field: **accept** the value, **send it to a person**, or **report that it could not be read**. Built for Track 3 of the Patram Innovision Hackathon by BharatGen.
+
+On 100 documents kept for the final test (1,710 fields), wrong values let through fall from **227 to 14**. Of the values we accept, **98.9% are right**, and 7.3% of fields go to a person.
+
+![Accuracy of accepted answers against the share of fields held back](results/chart.png)
+
+- [Two-page write-up](writeup/writeup.pdf), including what still goes wrong
+- [Example pages](demo/index.html): download the `demo` folder and open `index.html` in a browser
+
+## Reproduce the results
+
+You need Python 3.11 or newer. No GPU and no model download: this works from Patram's saved answers and takes under a minute.
+
+```
+pip install -r requirements.txt
+python reproduce.py
+```
+
+It checks that the frozen files are unchanged, fits the checker on the practice documents, scores the final test, prints every table, and says whether the printout is identical to [the one we submitted](results/final_report.txt).
+
+| Final test, 1,710 fields | Accuracy of accepted | Silent errors | Accepted | To a person | Not reported |
+|---|---|---|---|---|---|
+| Accept everything | 86.2% | 227 | 96.1% | 0.0% | 3.9% |
+| Two readings agree | 94.5% | 80 | 84.6% | 11.5% | 3.9% |
+| Patram's confidence only | 98.6% | 13 | 55.0% | 41.1% | 3.9% |
+| Two readings agree, plus confidence | 99.5% | 6 | 69.9% | 26.1% | 3.9% |
+| **Our checker** | **98.9%** | **14** | **77.7%** | **7.3%** | **15.0%** |
+
+A **silent error** is a wrong value that was accepted, so nobody would check it.
+
+## Try it on your own document
+
+The live demo runs Patram on Kaggle's free GPUs.
+
+1. On Hugging Face, get access to [Patram1.5-7B](https://huggingface.co/bharatgenai/Patram1.5-7B) and make a read token.
+2. On Kaggle, upload `data/patram_demo_dataset.zip` as a dataset named `patram-demo`.
+3. Import `notebooks/04_demo.ipynb`. Choose **GPU T4 x2**, turn **Internet On**, add the `patram-demo` dataset, and add your token as a secret named `HF_TOKEN`.
+4. Choose **Run All**, wait about 5 minutes for Patram to load, and use the form at the bottom.
+
+Pick a document type, or choose "Something else" and type the names of the fields you want. A page takes from half a minute to two minutes. Please use public or invented documents only.
+
+## How it works
+
+1. **Two first readings:** all fields as JSON, then again as a list, in other words and in reverse order.
+2. **Inspection:** for each label, Patram says whether the space is OK, blank, crossed out or unclear, what is written there, and in which part of the page.
+3. **Zoom:** doubtful fields are read again from an enlarged half of the page.
+4. **Decision:** a small logistic regression scores every value Patram offered, using token confidence, agreement, sums, formats and the rest of the page. A total that contradicts its own parts is never accepted without a person.
+
+Patram does all the reading. The checker sees only Patram's answers and token probabilities.
+
+## A second benchmark: CORD
+
+We wrote the rules for scoring 100 [CORD](https://huggingface.co/datasets/naver-clova-ix/cord-v2) receipts from Indonesia before Patram had read any of them. They are at the top of [evaluate_cord.py](evaluate_cord.py), with hashes in `results/frozen_cord.txt`. The checker is used unchanged. The result is not in yet. Once `data/patram_cord.jsonl` is here, `reproduce.py` prints it.
+
+## What is in here
+
+| Path | What it is |
+|---|---|
+| `reproduce.py` | The one command that prints every result |
+| `evaluate.py`, `evaluate_cord.py` | The final test and the CORD test |
+| `src/` | Prompts, scoring, checker, live pipeline, document generator |
+| `notebooks/` | The Kaggle notebooks that ran Patram, 02 to 05. They say "send to Claude" where the next step used the output file |
+| `data/docs`, `data/fresh` | Our 120 generated documents, each in three conditions, with correct answers |
+| `data/*.jsonl` | Patram's saved answers with the probability of every token |
+| `results/` | Printout, metrics, every single decision, chart, hashes of the frozen files |
+| `results/first_round/` | An earlier round with a first version of the checker. Those pages later became practice documents |
+| `make_kaggle_datasets.py` | Builds the Kaggle datasets for notebooks 02 and 03 |
+| `tests/` | Run with `python -m pytest` |
+
+Patram ran at commit `02bef1fe` in float16 on two T4 GPUs.
+
+## Credits and licences
+
+The code is MIT, our generated documents are CC BY 4.0. Receipts come from ICDAR 2019 SROIE and CORD; their photos are not copied here. Details are in [SOURCES.md](SOURCES.md). [Patram1.5-7B](https://huggingface.co/bharatgenai/Patram1.5-7B) is by BharatGen, Apache 2.0. The code and texts were written with the help of Claude, an AI assistant; every reading of a document is by Patram.

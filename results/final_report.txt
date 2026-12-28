@@ -1,0 +1,39 @@
+Practice:   3292 fields from 202 documents
+Final test: 1710 fields from 100 documents, none used before
+Target:     at most 1% errors among accepted answers
+
+                                  accuracy of accepted  silent errors  accepted  to a person  abstained  fields
+Accept everything                 86.2% (82.8%-89.5%)          227     96.1%         0.0%       3.9%    1710
+Both answers agree                94.5% (92.9%-95.9%)           80     84.6%        11.5%       3.9%    1710
+Confidence cutoff                 98.6% (97.3%-99.7%)           13     55.0%        41.1%       3.9%    1710
+Agree + confidence cutoff         99.5% (99.0%-99.9%)            6     69.9%        26.1%       3.9%    1710
+Our checker, first look only      98.9% (98.1%-99.5%)           15     76.7%         8.7%      14.7%    1710
+Our checker with second look      98.9% (98.4%-99.4%)           14     77.7%         7.3%      15.0%    1710
+
+Our checker with second look, by page condition
+                                  accuracy of accepted  silent errors  accepted  to a person  abstained  fields
+clean                             99.8% (99.3%-100.0%)            1     92.7%         3.5%       3.9%     490
+moderate                          99.8% (99.3%-100.0%)            1     89.2%         5.7%       5.1%     490
+real                              96.7% (94.2%-98.6%)            7     87.1%         9.6%       3.3%     240
+severe                            97.8% (95.7%-99.5%)            5     46.5%        11.6%      41.8%     490
+
+Our checker with second look, by document type
+                                  accuracy of accepted  silent errors  accepted  to a person  abstained  fields
+electricity_board                 99.4% (98.2%-100.0%)            1     79.0%         7.1%      13.8%     210
+electricity_company               99.4% (98.4%-100.0%)            1     81.0%         6.7%      12.4%     210
+income_certificate               100.0% (100.0%-100.0%)            0     83.6%         2.4%      13.9%     165
+medical_certificate               98.9% (96.7%-100.0%)            1     60.7%        17.3%      22.0%     150
+online_invoice                    99.3% (97.2%-100.0%)            1     75.6%         6.1%      18.3%     180
+phone_bill                       100.0% (100.0%-100.0%)            0     67.3%         4.8%      27.9%     165
+receipt                           96.7% (94.2%-98.6%)            7     87.1%         9.6%       3.3%     240
+store_invoice                     99.3% (98.0%-100.0%)            1     76.7%        10.0%      13.3%     180
+village_application               98.8% (97.4%-100.0%)            2     80.5%         2.9%      16.7%     210
+
+Our checker with second look, by trap
+                                  accuracy of accepted  silent errors  accepted  to a person  abstained  fields
+blank                             99.3% (97.7%-100.0%)            1     63.0%         7.4%      29.6%     243
+injection                        100.0% (100.0%-100.0%)            0     76.9%        11.8%      11.3%     186
+misprint                          99.2% (97.7%-100.0%)            1     70.4%         9.0%      20.6%     189
+normal                            99.3% (98.7%-99.7%)            5     81.0%         5.3%      13.7%     852
+
+Patram's first reading had 227 wrong values: 148 withheld, 43 sent to a person, 4 repaired and accepted, 12 got through.
