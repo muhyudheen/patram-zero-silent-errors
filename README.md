@@ -7,7 +7,7 @@ On 100 real receipts that nobody had looked at before, the wrong values it lets 
 ![Accuracy of accepted answers against the share of fields held back](results/chart.png)
 
 - [Two-page write-up](writeup/writeup.pdf), including what still goes wrong
-- [Example pages](demo/index.html): download the `demo` folder and open `index.html` in a browser
+- [Example pages, open in your browser](https://htmlpreview.github.io/?https://github.com/muhyudheen/patram-zero-silent-errors/blob/main/demo/index.html), or download [`demo/index.html`](demo/index.html) and open it
 
 ## Reproduce the results
 

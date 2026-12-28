@@ -1,4 +1,5 @@
 """Builds demo/index.html from saved answers of the final test. No GPU needed: python make_demo.py"""
+import base64
 import json
 import shutil
 import sys
@@ -75,6 +76,10 @@ def main():
 <nav role="tablist" aria-label="Example documents">{''.join(tabs)}</nav>{''.join(sections)}
 <footer>These pages are from my final test set. They are generated documents: every name, number and amount is invented. The answers shown are Patram's real saved answers. Click a page to enlarge it.</footer>
 </main><script>{SCRIPT}</script></html>"""
+    # Put the pictures inside the page, so that it also works from a single link.
+    for picture in (out / "images").iterdir():
+        data = base64.b64encode(picture.read_bytes()).decode()
+        html = html.replace(f'src="images/{picture.name}"', f'src="data:image/jpeg;base64,{data}"')
     (out / "index.html").write_text(html, encoding="utf-8")
     print(f"demo/index.html written with {len(PICKS)} documents, {sum(f.stat().st_size for f in out.rglob('*') if f.is_file()) / 1e6:.1f} MB")
 
