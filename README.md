@@ -74,7 +74,7 @@ The live demo runs Patram on Kaggle's free GPUs.
 3. Import `notebooks/04_demo.ipynb`. Choose **GPU T4 x2**, turn **Internet On**, add the `patram-demo-2` dataset, and add your token as a secret named `HF_TOKEN`.
 4. Choose **Run All**, wait about 5 minutes for Patram to load, and use the form at the bottom.
 
-Pick a document type, or choose "Something else" and type the names of the fields you want. A page takes from half a minute to two minutes. Please use public or invented documents only.
+Pick a document type, or choose "Something else" and type the names of the fields you want. A page takes from half a minute to two minutes. Please use public or invented documents only. We ran this notebook on Kaggle with version 1. The version 2 code is tested on Patram's saved answers, but not yet in a live run.
 
 ## How we got here, including a mistake
 
