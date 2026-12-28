@@ -3,7 +3,7 @@
 Works from Patram's saved answers, so it needs no GPU and takes under a minute. It
 1. checks that the checker and the scoring rules are still the files we froze before the final test,
 2. runs the evaluation and compares the printout with the one we submitted,
-3. scores the CORD receipts, if data/patram_cord.jsonl is there,
+3. scores the CORD receipts and compares that printout too,
 4. draws the chart in the write-up.
 """
 import hashlib
@@ -45,7 +45,9 @@ def main():
 
     if (ROOT / "data/patram_cord.jsonl").exists():
         print("=== SECOND BENCHMARK: CORD ===\n")
-        run("evaluate_cord.py")
+        cord_same = lines(run("evaluate_cord.py")) == lines((ROOT / "results/cord_report.txt").read_text(encoding="utf-8"))
+        same = same and cord_same
+        print("REPRODUCED: identical to our CORD report.\n" if cord_same else "NOT IDENTICAL to results/cord_report.txt.\n")
     run("make_chart.py")
     sys.exit(1 if changed or not same else 0)
 

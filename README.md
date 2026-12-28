@@ -2,7 +2,7 @@
 
 Patram 1.5 reads a document. Our checker then decides for every field: **accept** the value, **send it to a person**, or **report that it could not be read**. Built for Track 3 of the Patram Innovision Hackathon by BharatGen.
 
-On 100 documents kept for the final test (1,710 fields), wrong values let through fall from **227 to 14**. Of the values we accept, **98.9% are right**, and 7.3% of fields go to a person.
+On 100 documents kept for the final test (1,710 fields), wrong values let through fall from **227 to 14**. Of the values we accept, **98.9% are right**, and 7.3% of fields go to a person. On a [second benchmark](#a-second-benchmark-cord) of a new kind, they fall from 71 to 15, and 95.1% are right.
 
 ![Accuracy of accepted answers against the share of fields held back](results/chart.png)
 
@@ -52,7 +52,21 @@ Patram does all the reading. The checker sees only Patram's answers and token pr
 
 ## A second benchmark: CORD
 
-We wrote the rules for scoring 100 [CORD](https://huggingface.co/datasets/naver-clova-ix/cord-v2) receipts from Indonesia before Patram had read any of them. They are at the top of [evaluate_cord.py](evaluate_cord.py), with hashes in `results/frozen_cord.txt`. The checker is used unchanged. The result is not in yet. Once `data/patram_cord.jsonl` is here, `reproduce.py` prints it.
+We wrote the rules for scoring 100 [CORD](https://huggingface.co/datasets/naver-clova-ix/cord-v2) receipts from Indonesia before Patram had read any of them. They are at the top of [evaluate_cord.py](evaluate_cord.py), with hashes in `results/frozen_cord.txt`. The checker is used unchanged, on a kind of document it was never fitted on, and we scored it once.
+
+| CORD, 600 fields | Accuracy of accepted | Silent errors | Accepted | To a person | Not reported |
+|---|---|---|---|---|---|
+| Accept everything | 82.2% | 71 | 66.7% | 0.0% | 33.3% |
+| Two readings agree | 91.9% | 27 | 55.5% | 11.2% | 33.3% |
+| Patram's confidence only | 90.7% | 20 | 36.0% | 30.7% | 33.3% |
+| Two readings agree, plus confidence | 96.8% | 9 | 47.3% | 19.3% | 33.3% |
+| **Our checker** | **95.1%** | **15** | **50.8%** | **5.8%** | **43.3%** |
+
+Silent errors fall from 71 to 15, but this misses our 1% target clearly, and here the strictest simple rule does better on errors: 9, while accepting almost as much. Its price is sending three times as many fields to a person.
+
+CORD has no label for 264 of the 600 fields, often because the receipt does not print them. Any value accepted there counts as an error, and 12 of our 15 are of this kind. On the 336 labelled fields, 99.0% of accepted values are right (3 errors), but accepting everything is almost as good there (98.8%). So the hard part of CORD is noticing that something is *not* on the page.
+
+We looked at the 15 receipts afterwards. In 11, Patram took a printed amount from the wrong line, for example the total as the subtotal. One is a misread digit. In three, the accepted value is printed on the receipt but not labelled; we still count them as errors, because the rules were fixed. The full printout is in [results/cord_report.txt](results/cord_report.txt).
 
 ## What is in here
 
