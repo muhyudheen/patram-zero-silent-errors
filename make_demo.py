@@ -18,7 +18,7 @@ PICKS = [
     ("doc104_clean.jpg", "A total that doesn't add up", "Patram reads the page correctly, but the printed total does not match the charges. A person should look before anyone pays it."),
     ("doc125_severe.jpg", "Stained application form", "Four fields are covered by stains. They are reported as unreadable and the handwriting around them is still used."),
     ("doc114_severe.jpg", "Low-quality scan", "Some fields survive and some do not, so the checker decides field by field."),
-    ("doc113_clean.jpg", "A mistake we miss", "The invoice number is blank here. Patram borrows the “Invoice Details” number below it in every reading, so the checker is fooled."),
+    ("doc113_clean.jpg", "A mistake it misses", "The invoice number is blank here. Patram borrows the “Invoice Details” number below it in every reading, so the checker is fooled."),
 ]
 STYLE = """
 body{margin:0;background:#f6f8f7;color:#1c2321;font:16px/1.5 "Segoe UI",system-ui,sans-serif}
@@ -68,12 +68,12 @@ def main():
     html = f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zero silent errors with Patram 1.5</title><style>{STYLE}{CSS}</style><main>
 <h1>A checker for Patram that says when it isn't sure</h1>
-<p class="lead">Patram 1.5 reads each field up to four times and says which label belongs to each value. Our checker then accepts the value, sends it to a person, or reports that it could not be read.</p>
+<p class="lead">Patram 1.5 reads each field up to four times and says which label belongs to each value. My checker then accepts the value, sends it to a person, or reports that it could not be read.</p>
 <div class="score"><div><b>{new_all['silent_errors']} → {new['silent_errors']}</b>wrong values let through on 100 new real receipts ({new['fields']} fields)</div>
-<div><b>{old_all['silent_errors']} → {old['silent_errors']}</b>on our 100 test documents ({old['fields']:,} fields), where {old['accuracy']:.1%} of accepted values are right</div>
+<div><b>{old_all['silent_errors']} → {old['silent_errors']}</b>on my 100 test documents ({old['fields']:,} fields), where {old['accuracy']:.1%} of accepted values are right</div>
 <div><b>{old['review']:.1%}</b>of those fields go to a person. Another {old['abstain']:.1%} are reported as unreadable</div></div>
 <nav role="tablist" aria-label="Example documents">{''.join(tabs)}</nav>{''.join(sections)}
-<footer>These pages are from our final test set. They are generated documents: every name, number and amount is invented. The answers shown are Patram's real saved answers. Click a page to enlarge it.</footer>
+<footer>These pages are from my final test set. They are generated documents: every name, number and amount is invented. The answers shown are Patram's real saved answers. Click a page to enlarge it.</footer>
 </main><script>{SCRIPT}</script></html>"""
     (out / "index.html").write_text(html, encoding="utf-8")
     print(f"demo/index.html written with {len(PICKS)} documents, {sum(f.stat().st_size for f in out.rglob('*') if f.is_file()) / 1e6:.1f} MB")

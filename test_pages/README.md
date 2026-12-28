@@ -1,4 +1,4 @@
-# Three real pages we tried in the live demo
+# Three real pages I tried in the live demo
 
 Private names and the home address are covered with black boxes. These pages are not part of any measured result.
 
@@ -27,5 +27,5 @@ Private names and the home address are covered with black boxes. These pages are
 | Restaurant receipt | 4 | 3 | 0 | 0 | 1 (company name added in front of the address) |
 | Total | 24 | 5 | 0 | 3 | 16 |
 
-Three pages are far too few to measure accuracy. On the e-Seva page the print sits several lines below its labels, and our
-black boxes landed beside the department and receipt number labels, so those misses are partly caused by our covering.
+Three pages are far too few to measure accuracy. On the e-Seva page the print sits several lines below its labels, and my
+black boxes landed beside the department and receipt number labels, so those misses are partly caused by my covering.
